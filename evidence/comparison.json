@@ -1,0 +1,2164 @@
+{
+  "well": {
+    "r1": {
+      "source": "examples/rounds/r1/well.png",
+      "kind": "well",
+      "reference_figures": 74,
+      "measurement_sha256": "1547ad39644245212ca5d8c675d09360ef55ce596077a30d4bf79f5f23253f9c",
+      "metrics": {
+        "aspect": {
+          "value": 1.32,
+          "q25": 0.99159,
+          "median": 1.28683,
+          "q75": 1.72044,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.88401,
+          "q25": 0.60073,
+          "median": 0.6882,
+          "q75": 0.7431,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.02738,
+          "q25": 0.04317,
+          "median": 0.07956,
+          "q75": 0.15968,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.11004,
+          "q25": 0.16876,
+          "median": 0.19178,
+          "q75": 0.23373,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.0203,
+          "q25": 0.01295,
+          "median": 0.03156,
+          "q75": 0.06815,
+          "position": "middle_half"
+        },
+        "span_x": {
+          "value": 0.96562,
+          "q25": 1.0,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.96289,
+          "q25": 1.0,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r2": {
+      "source": "examples/rounds/r2/well.png",
+      "kind": "well",
+      "reference_figures": 74,
+      "measurement_sha256": "ad9aa640dcefb1f036226a815d60700b89ec7070420e920a22dd868b426aaa32",
+      "metrics": {
+        "aspect": {
+          "value": 1.2159,
+          "q25": 0.99159,
+          "median": 1.28683,
+          "q75": 1.72044,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.75327,
+          "q25": 0.60073,
+          "median": 0.6882,
+          "q75": 0.7431,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.05304,
+          "q25": 0.04317,
+          "median": 0.07956,
+          "q75": 0.15968,
+          "position": "middle_half"
+        },
+        "edge": {
+          "value": 0.10512,
+          "q25": 0.16876,
+          "median": 0.19178,
+          "q75": 0.23373,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.0024,
+          "q25": 0.01295,
+          "median": 0.03156,
+          "q75": 0.06815,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.95156,
+          "q25": 1.0,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.97909,
+          "q25": 1.0,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r3": {
+      "source": "examples/rounds/r3/well.png",
+      "kind": "well",
+      "reference_figures": 74,
+      "measurement_sha256": "ceda112b697ac56d5c4c41118c9023afa41841eb506e9199d9096d98ac4b489a",
+      "metrics": {
+        "aspect": {
+          "value": 1.2159,
+          "q25": 0.99159,
+          "median": 1.28683,
+          "q75": 1.72044,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.75255,
+          "q25": 0.60073,
+          "median": 0.6882,
+          "q75": 0.7431,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.05422,
+          "q25": 0.04317,
+          "median": 0.07956,
+          "q75": 0.15968,
+          "position": "middle_half"
+        },
+        "edge": {
+          "value": 0.10637,
+          "q25": 0.16876,
+          "median": 0.19178,
+          "q75": 0.23373,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00261,
+          "q25": 0.01295,
+          "median": 0.03156,
+          "q75": 0.06815,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.95156,
+          "q25": 1.0,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.98099,
+          "q25": 1.0,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r4": {
+      "source": "examples/rounds/r4/well.png",
+      "kind": "well",
+      "reference_figures": 74,
+      "measurement_sha256": "e03b83ea2c2b0d9dd808b758111b55d7d04ceecf8342afdc5cebf8976eec0d5f",
+      "metrics": {
+        "aspect": {
+          "value": 1.21631,
+          "q25": 0.99159,
+          "median": 1.28683,
+          "q75": 1.72044,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.75346,
+          "q25": 0.60073,
+          "median": 0.6882,
+          "q75": 0.7431,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.05476,
+          "q25": 0.04317,
+          "median": 0.07956,
+          "q75": 0.15968,
+          "position": "middle_half"
+        },
+        "edge": {
+          "value": 0.10601,
+          "q25": 0.16876,
+          "median": 0.19178,
+          "q75": 0.23373,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00265,
+          "q25": 0.01295,
+          "median": 0.03156,
+          "q75": 0.06815,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.95312,
+          "q25": 1.0,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.98099,
+          "q25": 1.0,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r5": {
+      "source": "examples/zh/well.png",
+      "kind": "well",
+      "reference_figures": 74,
+      "measurement_sha256": "c5e7360d46220517c5c60cf5486de23224e2c59c2648f9409e447d2b6d6e8cb1",
+      "metrics": {
+        "aspect": {
+          "value": 1.21668,
+          "q25": 0.99159,
+          "median": 1.28683,
+          "q75": 1.72044,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.75127,
+          "q25": 0.60073,
+          "median": 0.6882,
+          "q75": 0.7431,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.05487,
+          "q25": 0.04317,
+          "median": 0.07956,
+          "q75": 0.15968,
+          "position": "middle_half"
+        },
+        "edge": {
+          "value": 0.10963,
+          "q25": 0.16876,
+          "median": 0.19178,
+          "q75": 0.23373,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00311,
+          "q25": 0.01295,
+          "median": 0.03156,
+          "q75": 0.06815,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.95469,
+          "q25": 1.0,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.98289,
+          "q25": 1.0,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    }
+  },
+  "section": {
+    "r1": {
+      "source": "examples/rounds/r1/section.png",
+      "kind": "section",
+      "reference_figures": 82,
+      "measurement_sha256": "107581f4390f87406f5232d5a85e06d38ddbfa37a6c64c765e0f51333d5cbd29",
+      "metrics": {
+        "aspect": {
+          "value": 2.08855,
+          "q25": 1.06714,
+          "median": 1.47913,
+          "q75": 1.77596,
+          "position": "above_q75"
+        },
+        "paper": {
+          "value": 0.6662,
+          "q25": 0.3467,
+          "median": 0.49837,
+          "q75": 0.62557,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.11119,
+          "q25": 0.14719,
+          "median": 0.30272,
+          "q75": 0.42371,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.08565,
+          "q25": 0.12282,
+          "median": 0.15249,
+          "q75": 0.21069,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.01044,
+          "q25": 0.00744,
+          "median": 0.02543,
+          "q75": 0.04748,
+          "position": "middle_half"
+        },
+        "span_x": {
+          "value": 0.97031,
+          "q25": 0.99449,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.95425,
+          "q25": 0.98754,
+          "median": 0.99687,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r2": {
+      "source": "examples/rounds/r2/section.png",
+      "kind": "section",
+      "reference_figures": 82,
+      "measurement_sha256": "4cc8d35ca09eedb6ec0107563527b2cd11b94911b9803268bd082ccb14681dce",
+      "metrics": {
+        "aspect": {
+          "value": 1.79947,
+          "q25": 1.06714,
+          "median": 1.47913,
+          "q75": 1.77596,
+          "position": "above_q75"
+        },
+        "paper": {
+          "value": 0.71818,
+          "q25": 0.3467,
+          "median": 0.49837,
+          "q75": 0.62557,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.08215,
+          "q25": 0.14719,
+          "median": 0.30272,
+          "q75": 0.42371,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.11196,
+          "q25": 0.12282,
+          "median": 0.15249,
+          "q75": 0.21069,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00212,
+          "q25": 0.00744,
+          "median": 0.02543,
+          "q75": 0.04748,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.95312,
+          "q25": 0.99449,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.9382,
+          "q25": 0.98754,
+          "median": 0.99687,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r3": {
+      "source": "examples/rounds/r3/section.png",
+      "kind": "section",
+      "reference_figures": 82,
+      "measurement_sha256": "76b899fef0f90eb83347da560e60dfcb5bbead907127bc113ad10bf4618f7944",
+      "metrics": {
+        "aspect": {
+          "value": 1.79947,
+          "q25": 1.06714,
+          "median": 1.47913,
+          "q75": 1.77596,
+          "position": "above_q75"
+        },
+        "paper": {
+          "value": 0.68869,
+          "q25": 0.3467,
+          "median": 0.49837,
+          "q75": 0.62557,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.09541,
+          "q25": 0.14719,
+          "median": 0.30272,
+          "q75": 0.42371,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.11716,
+          "q25": 0.12282,
+          "median": 0.15249,
+          "q75": 0.21069,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00229,
+          "q25": 0.00744,
+          "median": 0.02543,
+          "q75": 0.04748,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.95312,
+          "q25": 0.99449,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.94101,
+          "q25": 0.98754,
+          "median": 0.99687,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r4": {
+      "source": "examples/rounds/r4/section.png",
+      "kind": "section",
+      "reference_figures": 82,
+      "measurement_sha256": "29bd46e4afdee4af2395324f366842531ad7822a3b3e19fe89811a3f59bdd7b8",
+      "metrics": {
+        "aspect": {
+          "value": 1.80051,
+          "q25": 1.06714,
+          "median": 1.47913,
+          "q75": 1.77596,
+          "position": "above_q75"
+        },
+        "paper": {
+          "value": 0.68485,
+          "q25": 0.3467,
+          "median": 0.49837,
+          "q75": 0.62557,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.09517,
+          "q25": 0.14719,
+          "median": 0.30272,
+          "q75": 0.42371,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.11831,
+          "q25": 0.12282,
+          "median": 0.15249,
+          "q75": 0.21069,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00185,
+          "q25": 0.00744,
+          "median": 0.02543,
+          "q75": 0.04748,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.95469,
+          "q25": 0.99449,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.94085,
+          "q25": 0.98754,
+          "median": 0.99687,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r5": {
+      "source": "examples/zh/section.png",
+      "kind": "section",
+      "reference_figures": 82,
+      "measurement_sha256": "cd66c61515cc9b645c1584d8426945040525e48ea5d33b1dfa68acdf44b90e2c",
+      "metrics": {
+        "aspect": {
+          "value": 1.80145,
+          "q25": 1.06714,
+          "median": 1.47913,
+          "q75": 1.77596,
+          "position": "above_q75"
+        },
+        "paper": {
+          "value": 0.67941,
+          "q25": 0.3467,
+          "median": 0.49837,
+          "q75": 0.62557,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.08126,
+          "q25": 0.14719,
+          "median": 0.30272,
+          "q75": 0.42371,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.11853,
+          "q25": 0.12282,
+          "median": 0.15249,
+          "q75": 0.21069,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00455,
+          "q25": 0.00744,
+          "median": 0.02543,
+          "q75": 0.04748,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.95625,
+          "q25": 0.99449,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.94366,
+          "q25": 0.98754,
+          "median": 0.99687,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    }
+  },
+  "map": {
+    "r1": {
+      "source": "examples/rounds/r1/map.png",
+      "kind": "map",
+      "reference_figures": 255,
+      "measurement_sha256": "9d809ba432923e5c36b567cbe501a03047c2689d977c374327d46b39843f4537",
+      "metrics": {
+        "aspect": {
+          "value": 1.63625,
+          "q25": 1.04794,
+          "median": 1.34383,
+          "q75": 1.68659,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.3783,
+          "q25": 0.29509,
+          "median": 0.48042,
+          "q75": 0.64495,
+          "position": "middle_half"
+        },
+        "chroma": {
+          "value": 0.60008,
+          "q25": 0.06729,
+          "median": 0.2141,
+          "q75": 0.38328,
+          "position": "above_q75"
+        },
+        "edge": {
+          "value": 0.02827,
+          "q25": 0.11481,
+          "median": 0.14934,
+          "q75": 0.18773,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.31625,
+          "q25": 0.01537,
+          "median": 0.02963,
+          "q75": 0.05689,
+          "position": "above_q75"
+        },
+        "span_x": {
+          "value": 0.90781,
+          "q25": 0.98125,
+          "median": 0.99833,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.9335,
+          "q25": 0.9793,
+          "median": 0.99687,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r2": {
+      "source": "examples/rounds/r2/map.png",
+      "kind": "map",
+      "reference_figures": 255,
+      "measurement_sha256": "d2955682748a6fa84c0c966f644aa8c1f6e498c5a0615d653131e7eeb564698a",
+      "metrics": {
+        "aspect": {
+          "value": 1.41387,
+          "q25": 1.04794,
+          "median": 1.34383,
+          "q75": 1.68659,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.42246,
+          "q25": 0.29509,
+          "median": 0.48042,
+          "q75": 0.64495,
+          "position": "middle_half"
+        },
+        "chroma": {
+          "value": 0.48567,
+          "q25": 0.06729,
+          "median": 0.2141,
+          "q75": 0.38328,
+          "position": "above_q75"
+        },
+        "edge": {
+          "value": 0.06228,
+          "q25": 0.11481,
+          "median": 0.14934,
+          "q75": 0.18773,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.02072,
+          "q25": 0.01537,
+          "median": 0.02963,
+          "q75": 0.05689,
+          "position": "middle_half"
+        },
+        "span_x": {
+          "value": 0.94844,
+          "q25": 0.98125,
+          "median": 0.99833,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.95585,
+          "q25": 0.9793,
+          "median": 0.99687,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r3": {
+      "source": "examples/rounds/r3/map.png",
+      "kind": "map",
+      "reference_figures": 255,
+      "measurement_sha256": "47fdc4a6dbe4b3cc8746983fb23e57dbbdf731fc81a65d777c7390a835d1127a",
+      "metrics": {
+        "aspect": {
+          "value": 1.47104,
+          "q25": 1.04794,
+          "median": 1.34383,
+          "q75": 1.68659,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.39836,
+          "q25": 0.29509,
+          "median": 0.48042,
+          "q75": 0.64495,
+          "position": "middle_half"
+        },
+        "chroma": {
+          "value": 0.50593,
+          "q25": 0.06729,
+          "median": 0.2141,
+          "q75": 0.38328,
+          "position": "above_q75"
+        },
+        "edge": {
+          "value": 0.06635,
+          "q25": 0.11481,
+          "median": 0.14934,
+          "q75": 0.18773,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.02188,
+          "q25": 0.01537,
+          "median": 0.02963,
+          "q75": 0.05689,
+          "position": "middle_half"
+        },
+        "span_x": {
+          "value": 0.94688,
+          "q25": 0.98125,
+          "median": 0.99833,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.95632,
+          "q25": 0.9793,
+          "median": 0.99687,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r4": {
+      "source": "examples/rounds/r4/map.png",
+      "kind": "map",
+      "reference_figures": 255,
+      "measurement_sha256": "d3b5db749febb0c9f08c414ed08f2c60b7416b99cced2f3a320e9b5846bde02f",
+      "metrics": {
+        "aspect": {
+          "value": 1.47144,
+          "q25": 1.04794,
+          "median": 1.34383,
+          "q75": 1.68659,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.39992,
+          "q25": 0.29509,
+          "median": 0.48042,
+          "q75": 0.64495,
+          "position": "middle_half"
+        },
+        "chroma": {
+          "value": 0.50602,
+          "q25": 0.06729,
+          "median": 0.2141,
+          "q75": 0.38328,
+          "position": "above_q75"
+        },
+        "edge": {
+          "value": 0.06384,
+          "q25": 0.11481,
+          "median": 0.14934,
+          "q75": 0.18773,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.02192,
+          "q25": 0.01537,
+          "median": 0.02963,
+          "q75": 0.05689,
+          "position": "middle_half"
+        },
+        "span_x": {
+          "value": 0.94844,
+          "q25": 0.98125,
+          "median": 0.99833,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.95632,
+          "q25": 0.9793,
+          "median": 0.99687,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r5": {
+      "source": "examples/zh/map.png",
+      "kind": "map",
+      "reference_figures": 255,
+      "measurement_sha256": "bf602438f50b40a0dd6673f85f8304a5f76d3de0123ad13fc15a7356d0c3e44b",
+      "metrics": {
+        "aspect": {
+          "value": 1.47181,
+          "q25": 1.04794,
+          "median": 1.34383,
+          "q75": 1.68659,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.39926,
+          "q25": 0.29509,
+          "median": 0.48042,
+          "q75": 0.64495,
+          "position": "middle_half"
+        },
+        "chroma": {
+          "value": 0.50529,
+          "q25": 0.06729,
+          "median": 0.2141,
+          "q75": 0.38328,
+          "position": "above_q75"
+        },
+        "edge": {
+          "value": 0.06655,
+          "q25": 0.11481,
+          "median": 0.14934,
+          "q75": 0.18773,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.02105,
+          "q25": 0.01537,
+          "median": 0.02963,
+          "q75": 0.05689,
+          "position": "middle_half"
+        },
+        "span_x": {
+          "value": 0.94844,
+          "q25": 0.98125,
+          "median": 0.99833,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.95862,
+          "q25": 0.9793,
+          "median": 0.99687,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    }
+  },
+  "slice": {
+    "r1": {
+      "source": "examples/rounds/r1/slice.png",
+      "kind": "slice",
+      "reference_figures": 43,
+      "measurement_sha256": "868aede6f0d8c8e18b35794d86cf5353e83dcd133a1945ffb4fcf9e40ea3d00a",
+      "metrics": {
+        "aspect": {
+          "value": 1.46,
+          "q25": 1.01661,
+          "median": 1.29241,
+          "q75": 1.49642,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.61682,
+          "q25": 0.28097,
+          "median": 0.40799,
+          "q75": 0.49822,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.15563,
+          "q25": 0.13518,
+          "median": 0.26821,
+          "q75": 0.3876,
+          "position": "middle_half"
+        },
+        "edge": {
+          "value": 0.073,
+          "q25": 0.09521,
+          "median": 0.13206,
+          "q75": 0.16934,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.03279,
+          "q25": 0.01883,
+          "median": 0.05872,
+          "q75": 0.10418,
+          "position": "middle_half"
+        },
+        "span_x": {
+          "value": 0.95469,
+          "q25": 0.99687,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.96347,
+          "q25": 0.99704,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r2": {
+      "source": "examples/rounds/r2/slice.png",
+      "kind": "slice",
+      "reference_figures": 43,
+      "measurement_sha256": "68b7099b54351f9982c03ba35acb9bffaa0e707f588ab7a7dfb01b65d4d6c22c",
+      "metrics": {
+        "aspect": {
+          "value": 1.13014,
+          "q25": 1.01661,
+          "median": 1.29241,
+          "q75": 1.49642,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.61304,
+          "q25": 0.28097,
+          "median": 0.40799,
+          "q75": 0.49822,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.12338,
+          "q25": 0.13518,
+          "median": 0.26821,
+          "q75": 0.3876,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.04376,
+          "q25": 0.09521,
+          "median": 0.13206,
+          "q75": 0.16934,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00376,
+          "q25": 0.01883,
+          "median": 0.05872,
+          "q75": 0.10418,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.95312,
+          "q25": 0.99687,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.96643,
+          "q25": 0.99704,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r3": {
+      "source": "examples/rounds/r3/slice.png",
+      "kind": "slice",
+      "reference_figures": 43,
+      "measurement_sha256": "f2324b00ff0c5a2a42d64728c2085a113e0f256fdc030ce3a28f333ff382ab7d",
+      "metrics": {
+        "aspect": {
+          "value": 1.15935,
+          "q25": 1.01661,
+          "median": 1.29241,
+          "q75": 1.49642,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.60375,
+          "q25": 0.28097,
+          "median": 0.40799,
+          "q75": 0.49822,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.12668,
+          "q25": 0.13518,
+          "median": 0.26821,
+          "q75": 0.3876,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.04434,
+          "q25": 0.09521,
+          "median": 0.13206,
+          "q75": 0.16934,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00385,
+          "q25": 0.01883,
+          "median": 0.05872,
+          "q75": 0.10418,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.94219,
+          "q25": 0.99687,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.96739,
+          "q25": 0.99704,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r4": {
+      "source": "examples/rounds/r4/slice.png",
+      "kind": "slice",
+      "reference_figures": 43,
+      "measurement_sha256": "3cd466bfac2c2261a55585dcc64bb11f9eaa96a0831ff2be3faadf2888d4238f",
+      "metrics": {
+        "aspect": {
+          "value": 1.15863,
+          "q25": 1.01661,
+          "median": 1.29241,
+          "q75": 1.49642,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.60194,
+          "q25": 0.28097,
+          "median": 0.40799,
+          "q75": 0.49822,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.12611,
+          "q25": 0.13518,
+          "median": 0.26821,
+          "q75": 0.3876,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.04895,
+          "q25": 0.09521,
+          "median": 0.13206,
+          "q75": 0.16934,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00402,
+          "q25": 0.01883,
+          "median": 0.05872,
+          "q75": 0.10418,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.94219,
+          "q25": 0.99687,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.96739,
+          "q25": 0.99704,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r5": {
+      "source": "examples/zh/slice.png",
+      "kind": "slice",
+      "reference_figures": 43,
+      "measurement_sha256": "e701fe15e8c00336f60316a089557596134fe5a6a827d71dfbf7ac4a9631a848",
+      "metrics": {
+        "aspect": {
+          "value": 1.15888,
+          "q25": 1.01661,
+          "median": 1.29241,
+          "q75": 1.49642,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.59918,
+          "q25": 0.28097,
+          "median": 0.40799,
+          "q75": 0.49822,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.12429,
+          "q25": 0.13518,
+          "median": 0.26821,
+          "q75": 0.3876,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.0562,
+          "q25": 0.09521,
+          "median": 0.13206,
+          "q75": 0.16934,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00459,
+          "q25": 0.01883,
+          "median": 0.05872,
+          "q75": 0.10418,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.94375,
+          "q25": 0.99687,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.96739,
+          "q25": 0.99704,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    }
+  },
+  "scatter": {
+    "r1": {
+      "source": "examples/rounds/r1/scatter.png",
+      "kind": "scatter",
+      "reference_figures": 188,
+      "measurement_sha256": "4cfa2460578df2fff4486122bd7924ff1087530c683997b2804f22d473d35fe2",
+      "metrics": {
+        "aspect": {
+          "value": 1.35135,
+          "q25": 1.05664,
+          "median": 1.4451,
+          "q75": 1.85062,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.94315,
+          "q25": 0.79367,
+          "median": 0.86657,
+          "q75": 0.90161,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.02316,
+          "q25": 0.01186,
+          "median": 0.02802,
+          "q75": 0.05412,
+          "position": "middle_half"
+        },
+        "edge": {
+          "value": 0.05131,
+          "q25": 0.07878,
+          "median": 0.10298,
+          "q75": 0.13584,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.0114,
+          "q25": 0.00933,
+          "median": 0.01841,
+          "q75": 0.02927,
+          "position": "middle_half"
+        },
+        "span_x": {
+          "value": 0.95312,
+          "q25": 0.99409,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.95781,
+          "q25": 0.98931,
+          "median": 0.99687,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r2": {
+      "source": "examples/rounds/r2/scatter.png",
+      "kind": "scatter",
+      "reference_figures": 188,
+      "measurement_sha256": "a459d3658e015d65c90148f85e79f9f44ff21d929f83a33db61e210d0a3b2e55",
+      "metrics": {
+        "aspect": {
+          "value": 1.07528,
+          "q25": 1.05664,
+          "median": 1.4451,
+          "q75": 1.85062,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.89493,
+          "q25": 0.79367,
+          "median": 0.86657,
+          "q75": 0.90161,
+          "position": "middle_half"
+        },
+        "chroma": {
+          "value": 0.00861,
+          "q25": 0.01186,
+          "median": 0.02802,
+          "q75": 0.05412,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.04004,
+          "q25": 0.07878,
+          "median": 0.10298,
+          "q75": 0.13584,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00247,
+          "q25": 0.00933,
+          "median": 0.01841,
+          "q75": 0.02927,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.92812,
+          "q25": 0.99409,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.96303,
+          "q25": 0.98931,
+          "median": 0.99687,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r3": {
+      "source": "examples/rounds/r3/scatter.png",
+      "kind": "scatter",
+      "reference_figures": 188,
+      "measurement_sha256": "e5cca2f51f7209660c7017c692df5b5d7bbf3f5e8e68e8a44f36506f239a0a02",
+      "metrics": {
+        "aspect": {
+          "value": 1.11279,
+          "q25": 1.05664,
+          "median": 1.4451,
+          "q75": 1.85062,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.88835,
+          "q25": 0.79367,
+          "median": 0.86657,
+          "q75": 0.90161,
+          "position": "middle_half"
+        },
+        "chroma": {
+          "value": 0.00897,
+          "q25": 0.01186,
+          "median": 0.02802,
+          "q75": 0.05412,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.04255,
+          "q25": 0.07878,
+          "median": 0.10298,
+          "q75": 0.13584,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00299,
+          "q25": 0.00933,
+          "median": 0.01841,
+          "q75": 0.02927,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.92812,
+          "q25": 0.99409,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.96174,
+          "q25": 0.98931,
+          "median": 0.99687,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r4": {
+      "source": "examples/rounds/r4/scatter.png",
+      "kind": "scatter",
+      "reference_figures": 188,
+      "measurement_sha256": "46e79ba49fa3dff38e297f061a730a7fbc3df28b0614b77a3962c40f66e68f23",
+      "metrics": {
+        "aspect": {
+          "value": 1.11271,
+          "q25": 1.05664,
+          "median": 1.4451,
+          "q75": 1.85062,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.89008,
+          "q25": 0.79367,
+          "median": 0.86657,
+          "q75": 0.90161,
+          "position": "middle_half"
+        },
+        "chroma": {
+          "value": 0.00896,
+          "q25": 0.01186,
+          "median": 0.02802,
+          "q75": 0.05412,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.04248,
+          "q25": 0.07878,
+          "median": 0.10298,
+          "q75": 0.13584,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00426,
+          "q25": 0.00933,
+          "median": 0.01841,
+          "q75": 0.02927,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.93125,
+          "q25": 0.99409,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.96174,
+          "q25": 0.98931,
+          "median": 0.99687,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r5": {
+      "source": "examples/zh/scatter.png",
+      "kind": "scatter",
+      "reference_figures": 188,
+      "measurement_sha256": "fdeb7d7fedc0b61c9168fc0c784bde27fc1842f1c922a68e11d6919915124d88",
+      "metrics": {
+        "aspect": {
+          "value": 1.11294,
+          "q25": 1.05664,
+          "median": 1.4451,
+          "q75": 1.85062,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.89707,
+          "q25": 0.79367,
+          "median": 0.86657,
+          "q75": 0.90161,
+          "position": "middle_half"
+        },
+        "chroma": {
+          "value": 0.05764,
+          "q25": 0.01186,
+          "median": 0.02802,
+          "q75": 0.05412,
+          "position": "above_q75"
+        },
+        "edge": {
+          "value": 0.04038,
+          "q25": 0.07878,
+          "median": 0.10298,
+          "q75": 0.13584,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00122,
+          "q25": 0.00933,
+          "median": 0.01841,
+          "q75": 0.02927,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.90781,
+          "q25": 0.99409,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.96,
+          "q25": 0.98931,
+          "median": 0.99687,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    }
+  },
+  "model": {
+    "r1": {
+      "source": "examples/rounds/r1/model.png",
+      "kind": "model",
+      "reference_figures": 62,
+      "measurement_sha256": "b507b808260b8a096f8594324135e0e1920bd4edf55a1a0fe2a0364eb123fc02",
+      "metrics": {
+        "aspect": {
+          "value": 1.31915,
+          "q25": 1.08925,
+          "median": 1.36502,
+          "q75": 1.89076,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.722,
+          "q25": 0.36364,
+          "median": 0.4953,
+          "q75": 0.57692,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.10945,
+          "q25": 0.12666,
+          "median": 0.26189,
+          "q75": 0.39897,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.03998,
+          "q25": 0.08761,
+          "median": 0.11105,
+          "q75": 0.13965,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.09137,
+          "q25": 0.02189,
+          "median": 0.03828,
+          "q75": 0.09725,
+          "position": "middle_half"
+        },
+        "span_x": {
+          "value": 0.70781,
+          "q25": 0.99531,
+          "median": 0.99844,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.89072,
+          "q25": 0.99138,
+          "median": 0.9961,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r2": {
+      "source": "examples/rounds/r2/model.png",
+      "kind": "model",
+      "reference_figures": 62,
+      "measurement_sha256": "7e5a1f1ad68f1a93a7b1073aa3f1e116644773135ca1cee9c4657f60a7376659",
+      "metrics": {
+        "aspect": {
+          "value": 1.37487,
+          "q25": 1.08925,
+          "median": 1.36502,
+          "q75": 1.89076,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.73991,
+          "q25": 0.36364,
+          "median": 0.4953,
+          "q75": 0.57692,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.19398,
+          "q25": 0.12666,
+          "median": 0.26189,
+          "q75": 0.39897,
+          "position": "middle_half"
+        },
+        "edge": {
+          "value": 0.05352,
+          "q25": 0.08761,
+          "median": 0.11105,
+          "q75": 0.13965,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.04954,
+          "q25": 0.02189,
+          "median": 0.03828,
+          "q75": 0.09725,
+          "position": "middle_half"
+        },
+        "span_x": {
+          "value": 0.9625,
+          "q25": 0.99531,
+          "median": 0.99844,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.88817,
+          "q25": 0.99138,
+          "median": 0.9961,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r3": {
+      "source": "examples/rounds/r3/model.png",
+      "kind": "model",
+      "reference_figures": 62,
+      "measurement_sha256": "fb90f3e323422f0b7a2ac93a18ab7c7b16f9a37f76537b0f654e386220679cec",
+      "metrics": {
+        "aspect": {
+          "value": 1.55248,
+          "q25": 1.08925,
+          "median": 1.36502,
+          "q75": 1.89076,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.68802,
+          "q25": 0.36364,
+          "median": 0.4953,
+          "q75": 0.57692,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.22685,
+          "q25": 0.12666,
+          "median": 0.26189,
+          "q75": 0.39897,
+          "position": "middle_half"
+        },
+        "edge": {
+          "value": 0.06513,
+          "q25": 0.08761,
+          "median": 0.11105,
+          "q75": 0.13965,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.05562,
+          "q25": 0.02189,
+          "median": 0.03828,
+          "q75": 0.09725,
+          "position": "middle_half"
+        },
+        "span_x": {
+          "value": 0.96094,
+          "q25": 0.99531,
+          "median": 0.99844,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.89563,
+          "q25": 0.99138,
+          "median": 0.9961,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r4": {
+      "source": "examples/rounds/r4/model.png",
+      "kind": "model",
+      "reference_figures": 62,
+      "measurement_sha256": "20132298fdffc956fffad5f8a3f70c3b992ae1c1dc551d010e0069a8d797ff57",
+      "metrics": {
+        "aspect": {
+          "value": 1.55203,
+          "q25": 1.08925,
+          "median": 1.36502,
+          "q75": 1.89076,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.688,
+          "q25": 0.36364,
+          "median": 0.4953,
+          "q75": 0.57692,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.22695,
+          "q25": 0.12666,
+          "median": 0.26189,
+          "q75": 0.39897,
+          "position": "middle_half"
+        },
+        "edge": {
+          "value": 0.0658,
+          "q25": 0.08761,
+          "median": 0.11105,
+          "q75": 0.13965,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.05562,
+          "q25": 0.02189,
+          "median": 0.03828,
+          "q75": 0.09725,
+          "position": "middle_half"
+        },
+        "span_x": {
+          "value": 0.96094,
+          "q25": 0.99531,
+          "median": 0.99844,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.89563,
+          "q25": 0.99138,
+          "median": 0.9961,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r5": {
+      "source": "examples/zh/model.png",
+      "kind": "model",
+      "reference_figures": 62,
+      "measurement_sha256": "d50adf54db5f47a1a80a9f50c293a4b966a45f626afb4b1e12b927cd9158e8fb",
+      "metrics": {
+        "aspect": {
+          "value": 1.55162,
+          "q25": 1.08925,
+          "median": 1.36502,
+          "q75": 1.89076,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.68609,
+          "q25": 0.36364,
+          "median": 0.4953,
+          "q75": 0.57692,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.21145,
+          "q25": 0.12666,
+          "median": 0.26189,
+          "q75": 0.39897,
+          "position": "middle_half"
+        },
+        "edge": {
+          "value": 0.06956,
+          "q25": 0.08761,
+          "median": 0.11105,
+          "q75": 0.13965,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.07704,
+          "q25": 0.02189,
+          "median": 0.03828,
+          "q75": 0.09725,
+          "position": "middle_half"
+        },
+        "span_x": {
+          "value": 0.96094,
+          "q25": 0.99531,
+          "median": 0.99844,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.92718,
+          "q25": 0.99138,
+          "median": 0.9961,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    }
+  },
+  "seismic": {
+    "r1": {
+      "source": "examples/rounds/r1/seismic.png",
+      "kind": "seismic",
+      "reference_figures": 72,
+      "measurement_sha256": "efd5a23ab8dccce6a96e1e44141e37f3596c6485c0be25dfa93fc788ec373836",
+      "metrics": {
+        "aspect": {
+          "value": 1.91429,
+          "q25": 1.23125,
+          "median": 1.77586,
+          "q75": 2.34145,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.41646,
+          "q25": 0.23099,
+          "median": 0.33673,
+          "q75": 0.42233,
+          "position": "middle_half"
+        },
+        "chroma": {
+          "value": 0.10718,
+          "q25": 0.16146,
+          "median": 0.2596,
+          "q75": 0.38797,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.06571,
+          "q25": 0.15236,
+          "median": 0.21516,
+          "q75": 0.2862,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.01809,
+          "q25": 0.02103,
+          "median": 0.04297,
+          "q75": 0.07141,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.91875,
+          "q25": 0.99844,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.95808,
+          "q25": 0.99494,
+          "median": 0.99826,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r2": {
+      "source": "examples/rounds/r2/seismic.png",
+      "kind": "seismic",
+      "reference_figures": 72,
+      "measurement_sha256": "266f4fb5b41a994c5a7ea1ca22596fa880d79d3fcf570ce75f70ebe9c4f457dc",
+      "metrics": {
+        "aspect": {
+          "value": 1.81892,
+          "q25": 1.23125,
+          "median": 1.77586,
+          "q75": 2.34145,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.71318,
+          "q25": 0.23099,
+          "median": 0.33673,
+          "q75": 0.42233,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.08686,
+          "q25": 0.16146,
+          "median": 0.2596,
+          "q75": 0.38797,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.06359,
+          "q25": 0.15236,
+          "median": 0.21516,
+          "q75": 0.2862,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00407,
+          "q25": 0.02103,
+          "median": 0.04297,
+          "q75": 0.07141,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.95156,
+          "q25": 0.99844,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.9375,
+          "q25": 0.99494,
+          "median": 0.99826,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r3": {
+      "source": "examples/rounds/r3/seismic.png",
+      "kind": "seismic",
+      "reference_figures": 72,
+      "measurement_sha256": "725af06f4ce8a313122477d2bdfaae5d237eb5dc5547cbba7b86afcaec5ace9f",
+      "metrics": {
+        "aspect": {
+          "value": 1.87465,
+          "q25": 1.23125,
+          "median": 1.77586,
+          "q75": 2.34145,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.70561,
+          "q25": 0.23099,
+          "median": 0.33673,
+          "q75": 0.42233,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.09013,
+          "q25": 0.16146,
+          "median": 0.2596,
+          "q75": 0.38797,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.06279,
+          "q25": 0.15236,
+          "median": 0.21516,
+          "q75": 0.2862,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00418,
+          "q25": 0.02103,
+          "median": 0.04297,
+          "q75": 0.07141,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.95156,
+          "q25": 0.99844,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.93842,
+          "q25": 0.99494,
+          "median": 0.99826,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r4": {
+      "source": "examples/rounds/r4/seismic.png",
+      "kind": "seismic",
+      "reference_figures": 72,
+      "measurement_sha256": "4d84a10a72a00b99bc17daf26590f25fa74fd8dd624264c240a953b6579be2d0",
+      "metrics": {
+        "aspect": {
+          "value": 1.08416,
+          "q25": 1.23125,
+          "median": 1.77586,
+          "q75": 2.34145,
+          "position": "below_q25"
+        },
+        "paper": {
+          "value": 0.72151,
+          "q25": 0.23099,
+          "median": 0.33673,
+          "q75": 0.42233,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.0748,
+          "q25": 0.16146,
+          "median": 0.2596,
+          "q75": 0.38797,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.06528,
+          "q25": 0.15236,
+          "median": 0.21516,
+          "q75": 0.2862,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00342,
+          "q25": 0.02103,
+          "median": 0.04297,
+          "q75": 0.07141,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.975,
+          "q25": 0.99844,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.96441,
+          "q25": 0.99494,
+          "median": 0.99826,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "r5": {
+      "source": "examples/zh/seismic.png",
+      "kind": "seismic",
+      "reference_figures": 72,
+      "measurement_sha256": "b67c818c6b62616dbf18f24bec367aabde9a981db64a8abc06dee61838fdd36c",
+      "metrics": {
+        "aspect": {
+          "value": 1.08455,
+          "q25": 1.23125,
+          "median": 1.77586,
+          "q75": 2.34145,
+          "position": "below_q25"
+        },
+        "paper": {
+          "value": 0.71658,
+          "q25": 0.23099,
+          "median": 0.33673,
+          "q75": 0.42233,
+          "position": "above_q75"
+        },
+        "chroma": {
+          "value": 0.07466,
+          "q25": 0.16146,
+          "median": 0.2596,
+          "q75": 0.38797,
+          "position": "below_q25"
+        },
+        "edge": {
+          "value": 0.06715,
+          "q25": 0.15236,
+          "median": 0.21516,
+          "q75": 0.2862,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.00348,
+          "q25": 0.02103,
+          "median": 0.04297,
+          "q75": 0.07141,
+          "position": "below_q25"
+        },
+        "span_x": {
+          "value": 0.975,
+          "q25": 0.99844,
+          "median": 1.0,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.9661,
+          "q25": 0.99494,
+          "median": 0.99826,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    }
+  },
+  "mechanism": {
+    "concept": {
+      "source": "media/flow-concept.png",
+      "kind": "mechanism",
+      "reference_figures": 67,
+      "measurement_sha256": "3e6ba4022ff0693a710c7e6c61f0fb2922bfc6886f2bbedbd26d73e968e5f2ce",
+      "metrics": {
+        "aspect": {
+          "value": 1.5,
+          "q25": 1.38387,
+          "median": 1.68646,
+          "q75": 2.22553,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.26358,
+          "q25": 0.37272,
+          "median": 0.66401,
+          "q75": 0.83381,
+          "position": "below_q25"
+        },
+        "chroma": {
+          "value": 0.12067,
+          "q25": 0.01004,
+          "median": 0.08579,
+          "q75": 0.27705,
+          "position": "middle_half"
+        },
+        "edge": {
+          "value": 0.08105,
+          "q25": 0.09635,
+          "median": 0.11858,
+          "q75": 0.15798,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.06303,
+          "q25": 0.01699,
+          "median": 0.02807,
+          "q75": 0.06154,
+          "position": "above_q75"
+        },
+        "span_x": {
+          "value": 0.98438,
+          "q25": 0.98438,
+          "median": 0.99844,
+          "q75": 1.0,
+          "position": "middle_half"
+        },
+        "span_y": {
+          "value": 0.92506,
+          "q25": 0.96849,
+          "median": 0.99138,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    },
+    "vector": {
+      "source": "examples/zh/mechanism.png",
+      "kind": "mechanism",
+      "reference_figures": 67,
+      "measurement_sha256": "dd91964008c5afa72c3f976430f157a0079d1a1c78e80b84cd6900f6b02c6932",
+      "metrics": {
+        "aspect": {
+          "value": 1.57962,
+          "q25": 1.38387,
+          "median": 1.68646,
+          "q75": 2.22553,
+          "position": "middle_half"
+        },
+        "paper": {
+          "value": 0.28298,
+          "q25": 0.37272,
+          "median": 0.66401,
+          "q75": 0.83381,
+          "position": "below_q25"
+        },
+        "chroma": {
+          "value": 0.08557,
+          "q25": 0.01004,
+          "median": 0.08579,
+          "q75": 0.27705,
+          "position": "middle_half"
+        },
+        "edge": {
+          "value": 0.06187,
+          "q25": 0.09635,
+          "median": 0.11858,
+          "q75": 0.15798,
+          "position": "below_q25"
+        },
+        "dark": {
+          "value": 0.05402,
+          "q25": 0.01699,
+          "median": 0.02807,
+          "q75": 0.06154,
+          "position": "middle_half"
+        },
+        "span_x": {
+          "value": 0.97813,
+          "q25": 0.98438,
+          "median": 0.99844,
+          "q75": 1.0,
+          "position": "below_q25"
+        },
+        "span_y": {
+          "value": 0.91605,
+          "q25": 0.96849,
+          "median": 0.99138,
+          "q75": 1.0,
+          "position": "below_q25"
+        }
+      },
+      "interpretation": "Check the layout at final size. Do not manufacture detail, alter values or mask noise to match a percentile."
+    }
+  }
+}

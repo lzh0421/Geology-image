@@ -1,0 +1,1 @@
+-r skills/geology-image/scripts/requirements.txt

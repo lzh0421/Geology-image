@@ -1,0 +1,7 @@
+interface:
+  display_name: "Geology Image · 地学科研绘图"
+  short_description: "从测井、地震和储层数据绘制中英文论文图，核对证据、比例与图例"
+  default_prompt: "请用 $geology-image 检查我的数据与目标期刊要求，先画一版地学图，和同类期刊图对照后修正，交付可编辑图、图注和核查结果。"
+
+policy:
+  allow_implicit_invocation: true

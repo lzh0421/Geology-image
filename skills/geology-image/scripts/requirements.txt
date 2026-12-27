@@ -1,0 +1,8 @@
+# Python >= 3.10
+numpy>=1.26
+matplotlib>=3.8
+scipy>=1.11
+Pillow>=10
+# Local Excel import and optional verification of PDF text and fonts
+openpyxl>=3.1
+pypdf>=4.0

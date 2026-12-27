@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Geology Image · 论文图件对照</title>
+<link rel="stylesheet" href="docs/gallery.css">
+<script defer src="docs/gallery-data.js"></script>
+<script defer src="docs/gallery.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="sprite" aria-hidden="true">
+<symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M20 15v5h-5M4 15v5h5"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+<symbol id="pull" viewBox="0 0 24 24"><path d="M12 3v11M7 9l5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></symbol>
+</svg>
+<div class="mast"><header class="wrap"><a class="logo" href="#well"><svg width="33" height="33" viewBox="0 0 36 36" role="img" aria-label="地层标记" fill="none" stroke="currentColor" stroke-linejoin="round"><g stroke-width="2.9"><path d="M2 14 12 8 23 12 34 5"/><path d="M2 20 12 14 23 18 34 11" stroke="#c2653f"/><path d="M2 26 12 20 23 24 34 17"/><path d="M2 32 12 26 23 30 34 23"/></g></svg><b>Geology Image</b></a>
+<nav aria-label="页面"><button id="showAtlas" aria-pressed="true">图件对照</button><button id="showObs" aria-pressed="false">实测图件</button><button id="showIndex" aria-pressed="false">样本检索</button></nav>
+<a class="ebook" href="docs/atlas.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#book"/></svg><span>绘图手册</span> PDF</a></header></div>
+<noscript>交互功能需要启用本地 JavaScript，也可直接打开上方的 PDF 手册。</noscript>
+<main class="wrap">
+<section id="art">
+<div id="tabs" aria-label="图件类型"></div>
+<section class="head">
+<div aria-live="polite"><p class="eyebrow" id="plateNo"></p><h1 id="headText"></h1>
+<p class="question" id="question"></p></div>
+<div class="switches">
+<button id="gray" class="toggle" aria-pressed="false"><i></i>灰度检查</button>
+<div class="radio" aria-label="定稿图语言"><button aria-pressed="true" id="zh">中文</button><button aria-pressed="false" id="en">EN</button></div>
+</div></section>
+<div class="compare">
+<figure class="box before">
+<div class="cap"><div class="flex"><h2 id="beforeTitle">试排</h2><div id="rounds" class="rounds"></div></div><button class="grow" id="largeA" aria-label="放大左图"><svg class="icon"><use href="#expand"/></svg></button></div>
+<button id="imgA" class="plate" aria-label="放大试排图"><img id="draft" alt="试排"></button>
+<figcaption id="weak"></figcaption>
+</figure>
+<figure class="box done">
+<div class="cap"><div class="flex"><h2 id="doneTitle">定稿</h2><span id="spec"></span></div><button class="grow" id="largeB" aria-label="放大定稿图"><svg class="icon"><use href="#expand"/></svg></button></div>
+<button id="imgB" class="plate" aria-label="放大定稿图"><img id="final" alt="定稿"></button>
+<figcaption id="strong"></figcaption>
+</figure></div>
+<div id="grayNote" hidden>灰度预览只用于寻找难区分的符号。振幅正负两端可能同灰，正式黑白稿应从数值重绘单调灰阶并注明极性。</div>
+<div class="downloads"><div class="flex"><svg class="icon"><use href="#pull"/></svg><b>取用定稿</b></div><div id="files"></div><div id="typeTag"></div></div>
+<div class="prose"><section><h3>绘图取舍</h3><p id="takeaway"></p><p class="fine" id="limit"></p></section><section><h3>核查结果</h3><p id="proof"></p>
+<div id="metric"></div><p class="fine" id="reason"></p></section><section><h3>对照论文</h3><div id="refs"></div><button class="text" id="more"></button></section></div>
+<div class="edge"><a href="docs/atlas.pdf#page=11" target="_blank" rel="noopener">跨图核查　↗</a><p id="tip">左右方向键切换图件　·　点击图片放大</p><button class="text" id="nextCase"></button></div>
+</section>
+<section id="observed" hidden>
+<section class="head"><div><p class="eyebrow">OBSERVED DATA　 /　 PANGAEA</p><h1>用公开实测资料检验画法</h1><p class="question">两份原表，保留原始单位和缺测。点击图件放大，资料引用与选择条件见下方。</p></div>
+<div class="radio" aria-label="实测图语言"><button aria-pressed="true" id="obsZh">中文</button><button aria-pressed="false" id="obsEn">EN</button></div></section>
+<div class="compare">
+<figure class="box done"><div class="cap"><h2>5068_H 钻孔测井</h2><button class="grow" id="growLog" aria-label="放大实测测井图"><svg class="icon"><use href="#expand"/></svg></button></div>
+<button id="logPlate" class="plate" aria-label="实测测井图"><img alt="DOVE-ICDP 5068_H" id="obsLog" loading="lazy"></button>
+<figcaption>3,850 个深度样点，间隔 0.02 m。纵波速度和深电阻率分别自 44.42 m 和 56.38 m 才有读数。保留空白，不外推曲线。</figcaption>
+</figure>
+<figure class="box done"><div class="cap"><h2>Bakken 岩心孔渗</h2><button class="grow" id="growCross" aria-label="放大实测孔渗图"><svg class="icon"><use href="#expand"/></svg></button></div>
+<button id="crossPlate" class="plate" aria-label="实测孔渗图"><img alt="Bakken · 3.4 MPa" id="obsCross" loading="lazy"></button>
+<figcaption>只取 3.4 MPa 静水围压下的 17 个样品，按原始编号后缀分组。渗透率为对数轴。避免将同一岩心在不同围压下的测量视为独立样品。</figcaption>
+</figure></div>
+<div class="observedText"><section><h3>曲线覆盖不同，不能补齐</h3><p>沿原表深度 0.42 至 77.40 m 排列六条曲线。总自然伽马、钾、铀、钍全段有值。纵波速度有 1,450 个读数，深电阻率有 930 个。长缺测段单列说明。未填充、平滑、换深度基准或推断岩性。</p>
+<div id="logFiles" class="ofiles"></div><p class="credit">Zeeden, C., Ulfers, A., Wonik, T. &amp; Grelle, T. (2026). <a href="https://doi.pangaea.de/10.1594/PANGAEA.995769" target="_blank" rel="noopener">Downhole logging data from DOVE-ICDP borehole 5068_H at Lichtenegg</a>. PANGAEA, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p></section>
+<section><h3>先固定围压，再比较样品</h3><p>17 个编号、8 级围压，共 136 行。111 行有成对的孔渗值，其中 5 行渗透率记录为零。选取所有编号都完整的 3.4 MPa 档，17 点全部保留。没有给零值加小常数，也没有拟合趋势。</p>
+<div id="crossFiles" class="ofiles"></div><p class="credit">Firdaus, G. &amp; Prasad, M. (2021). <a href="https://doi.pangaea.de/10.1594/PANGAEA.933114" target="_blank" rel="noopener">Pressure-dependent porosity and permeability of Bakken Petroleum System cores</a>. PANGAEA, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</p></section></div>
+</section>
+<section id="library" hidden>
+<div class="head"><div><p class="eyebrow">REFERENCE INDEX　 /　 2021 – 2026</p><h1>期刊图件索引</h1>
+<p class="question">1,493 张编号主图　·　254 篇论文　·　12 种期刊</p></div>
+<a class="csv" href="evidence/figures.csv" download><svg class="icon"><use href="#pull"/></svg>完整索引 CSV</a></div>
+<div class="filters"><div class="search"><svg class="icon"><use href="#lens"/></svg><input type="search" id="query" aria-label="搜索 DOI、期刊或编号" placeholder="搜索 DOI、期刊或 #序号"></div>
+<select aria-label="图型" id="kinds"></select><select aria-label="期刊" id="venues"></select><select aria-label="年份" id="years"></select>
+<button id="clear">清空筛选</button></div>
+<div id="indexline"><div id="matches" aria-live="polite"></div><div>按整张主图计数　·　点击论文链接可查看原始出处</div></div>
+<div class="twrap"><table><thead><tr><th>序号</th><th>主要图型</th><th>刊物</th><th>年份</th><th>图号</th><th>论文 DOI</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="empty" hidden>没有符合条件的主图。调整图型或清空筛选后重新检索。</p>
+<div class="pages"><button id="prev">上一页</button><span id="pageN"></span><button id="next">下一页</button></div>
+<details><summary>这批样本如何整理与使用</summary><p>2021 至 2026 年开放来源中，国内中文核心期刊 770 张，国际期刊 723 张。对 1,527 个候选文件解码筛查，剔除 19 张偏题图、9 张界面图和 6 张近重复图。序号沿用缩略图复核时的位置，剔除后有间断。分图按整张主图计，同一 DOI 最多 8 张。</p><p>先逐张浏览缩略图，按主图形态归类，再放大代表性图件对照。统计描述当前样本，不能作为录用标准。项目只附来源、量测及归纳，不含论文原图。访问论文需联网，并遵循原站访问条件。</p></details>
+</section>
+<footer><span>Geology Image　/　1.0</span><span>图件对照使用合成数据与概念示意，实测图件另列来源。投稿前核对原始证据和期刊要求。</span></footer>
+</main>
+<dialog id="viewer" aria-labelledby="bigTitle">
+<div class="toolrow"><b id="bigTitle"></b><div class="flex"><button id="zoomOut" aria-label="缩小">−</button><button id="fit" aria-label="适应窗口">适应</button><button id="zoomIn" aria-label="放大">＋</button><button id="close" aria-label="关闭">×</button></div></div>
+<div id="viewport"><img id="big" alt="大图"></div></dialog>
+</body></html>

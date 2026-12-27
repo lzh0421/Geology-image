@@ -1,0 +1,160 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>地学科研绘图手册 · Geology Image</title><style>
+@page{size:A4 landscape;margin:0}
+:root{--ink:#0b3236;--dim:#506967;--line:#cddbd7;--sea:#006e70;--rust:#ac4724;--sand:#f5f1e8}
+*{box-sizing:border-box}
+body{margin:0;background:#e3e9e7;color:var(--ink);font:10pt/1.58 Arial,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{position:relative;display:block;width:297mm;height:209.8mm;break-after:page;background:white;padding:8mm 12mm 9mm;overflow:hidden}
+article:last-of-type{break-after:auto}
+h1,h2,h3,p,figure{margin:0} a{color:inherit;text-decoration:none}
+header,footer,.flex,.id,.headrow{display:flex;align-items:center;justify-content:space-between}
+header{height:10mm;border-bottom:1px solid var(--ink);padding-bottom:3mm;font:700 8pt/1.1 Arial,"Microsoft YaHei";letter-spacing:.2mm}
+.id{gap:2.7mm;font:750 11pt/1.1 Arial;letter-spacing:-.12mm}
+.id svg{width:7mm;height:7mm}
+header span{letter-spacing:.5mm;color:var(--sea);font-size:8.5pt}
+footer{position:absolute;left:12mm;right:12mm;bottom:6.5mm;height:8mm;border-top:1px solid var(--line);padding-top:3mm;color:var(--dim);font-size:8.2pt}
+.footno{font-weight:bold;color:var(--ink);letter-spacing:.32mm}
+.cover{padding:0;background:var(--ink);color:white}
+.cover img{width:100%;height:167mm;display:block;object-fit:cover}
+.cover .flex{padding:0 13mm;height:42mm}
+.cover h1{font:700 22pt/1.2 "Microsoft YaHei";letter-spacing:.2mm}
+.cover p{font-size:10pt;color:#cbe3db;margin-top:2mm}
+.cover a{border-left:1px solid #799595;padding:2mm 0 2mm 6mm;font-size:10pt}
+.cover a b{letter-spacing:.55mm;color:#e9b28d;font:700 8pt/2 Arial}
+h2{font-size:21pt;line-height:1.28;letter-spacing:-.3mm}
+h2 em{font:400 11pt Arial;color:var(--dim);margin-left:4mm;letter-spacing:0}
+.headrow{margin-top:5mm;align-items:baseline}
+.stat{font-size:9.3pt;color:var(--dim);text-align:right}
+.num{font-size:12pt;font-weight:700;color:var(--sea);margin-right:1mm}
+.question{margin-top:1.5mm;font-size:11.5pt;color:var(--sea);font-weight:700}
+.desk{display:grid;grid-template-columns:85mm 1fr;gap:8mm;height:145.5mm;margin-top:4.5mm}
+aside{border-right:1px solid var(--line);padding-right:6mm;height:100%}
+.tag{font-weight:700;font-size:8pt;color:var(--rust);letter-spacing:.13mm;margin:0 0 1mm;line-height:1.25}
+aside .draft{display:block;width:100%;height:38mm;object-fit:contain;object-position:center center;margin-bottom:1.6mm}
+aside p{font-size:9.3pt;line-height:1.52;text-align:justify}
+aside .block{border-top:1px solid var(--line);margin-top:3.4mm;padding-top:3mm}
+aside .block b{font-size:9.1pt;display:block;line-height:1.45;color:var(--sea);margin-bottom:1mm}
+aside .refs a{font-size:8.3pt;display:block;line-height:1.7;color:var(--sea)}
+aside .refs a span{color:var(--dim);font-size:7.7pt}
+.right{display:flex;flex-direction:column;margin:0;align-items:stretch;min-width:0}
+.right .key{display:flex;justify-content:space-between;align-items:center;height:4.5mm;font-size:8.25pt;color:var(--dim);gap:3mm}
+.right .key strong{color:var(--sea);font-size:8.5pt;letter-spacing:.3mm}
+.right img{flex:none;display:block;width:180mm;height:138mm;object-fit:contain;margin-top:2.4mm}
+.limits{font-size:8pt;max-width:242mm}
+.sub{font-size:10.3pt;color:var(--dim);margin:2.3mm 0 4.5mm}
+.two{display:grid;grid-template-columns:176mm 1fr;gap:9mm;border-top:1px solid var(--line);padding-top:4.5mm}
+.thead,.row{display:grid;grid-template-columns:13mm 46mm 18mm 45mm 45mm;gap:1.6mm;align-items:center;font-size:10.1pt;height:11.4mm;border-bottom:1px solid var(--line)}
+.thead{color:var(--dim);height:8mm;font-size:8pt}
+.row i{font-style:normal;color:var(--rust);font-size:8.5pt}
+.row b{font-weight:600}
+.row .measure{display:grid;grid-template-columns:1fr 14mm;gap:2mm;align-items:center;text-align:right;font-size:9pt;padding-right:1mm}
+.measure s{display:block;height:2.4mm;background:#e7eeeb}
+.measure s span{display:block;background:var(--sea);height:100%}
+.measure.c s span{background:#c37148}
+.tnote{font-size:8.5pt;color:var(--dim);margin-top:2.5mm}
+.note{padding:5.5mm 6mm;background:#f4f6f1}
+.note h3,.trip h3,.chk h3{font-size:12pt;color:var(--ink);margin-bottom:2mm}
+.note p{margin:1.3mm 0 3.8mm;font-size:9.5pt;line-height:1.63}
+.note .last{margin-bottom:0}
+.note a{color:var(--sea);font-size:9pt}
+.trip{display:grid;grid-template-columns:repeat(3,1fr);gap:7mm}
+.trip section{border-top:1px solid var(--ink);padding-top:3mm}
+.trip img{object-fit:contain;width:100%;height:59mm;margin:2mm 0}
+.trip table{border-collapse:collapse;width:100%;margin:0 0 4mm;font-size:9pt;line-height:1.45}
+td,th{border-bottom:1px solid var(--line);padding:1.3mm 1mm;text-align:right;font-weight:400}
+th{color:var(--sea);font-weight:700}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+.trip p{font-size:9.3pt;line-height:1.6}
+.chk{display:grid;grid-template-columns:1fr 1fr;gap:5mm 9mm;margin-bottom:7mm}
+.chk section{border-top:1px solid var(--line);padding:3mm 0 0;min-height:27mm}
+.chk h3 b{color:var(--rust);font-family:Arial;font-size:10pt;margin-right:2mm}
+.chk p{line-height:1.7}
+.rack{background:var(--ink);color:white;padding:5mm 6mm}
+.rack h3{font-size:11pt;margin-bottom:1.8mm}.rack p{font-size:9pt;color:#d5e3e0}
+.rack a{display:inline-block;border-bottom:1px solid #83afa5;font-size:9pt;color:white;margin-right:5mm;margin-top:2.3mm}
+@media screen{article{margin:20px auto;box-shadow:0 4px 30px #16352d22}}
+</style></head><body><article class="cover" id="top"><img alt="原创地质剖切插画" src="../media/cover.png"><div class="flex"><div><h1>地学科研绘图手册</h1><p>从单井证据到三维解释　·　八类图件的试排、修订与核查</p></div><a href="#index"><b>FIELD GUIDE　 /　 01</b><br>图件索引　02</a><a href="#checks"><b>CROSS-CHECKS</b><br>跨图核查　11</a><a href="#press"><b>FINAL SIZE</b><br>投稿检查　12</a><a href="#well-obs"><b>FIELD DATA</b><br>实测数据　13</a></div></article><article id="index"><header><a class="id" href="#index"><svg width="33" height="33" viewBox="0 0 36 36" role="img" aria-label="地层标记" fill="none" stroke="currentColor" stroke-linejoin="round"><g stroke-width="2.9"><path d="M2 14 12 8 23 12 34 5"/><path d="M2 20 12 14 23 18 34 11" stroke="#c2653f"/><path d="M2 26 12 20 23 24 34 17"/><path d="M2 32 12 26 23 30 34 23"/></g></svg> Geology Image</a><span>01　/　READING THE SAMPLE</span><a href="#index">样本与索引　/　目录</a></header><div class="headrow"><h2>同类图件放在一起读</h2><div class="stat">12 种期刊　 /　 254 篇论文　 /　 <span class="num">1,493</span> 张编号主图</div></div>
+<p class="sub">先辨认每张图要回答的问题，再比较图层、比例、标注与视觉层次。点击下表图名进入相应案例。</p>
+<div class="two"><div><div class="thead"><div>页码</div><div>主要图型</div><div>图数</div><div>近白像素中位数</div><div>显色像素中位数</div></div>
+<a href="#well" class="row"><i>03</i><b>单井图</b><div>74</div><span class="measure "><s><span style="width:68.82000000000001%"></span></s>68.8%</span><span class="measure c"><s><span style="width:7.956%"></span></s>8.0%</span></a><a href="#section" class="row"><i>04</i><b>连井剖面</b><div>82</div><span class="measure "><s><span style="width:49.836999999999996%"></span></s>49.8%</span><span class="measure c"><s><span style="width:30.272%"></span></s>30.3%</span></a><a href="#map" class="row"><i>05</i><b>平面图</b><div>255</div><span class="measure "><s><span style="width:48.042%"></span></s>48.0%</span><span class="measure c"><s><span style="width:21.41%"></span></s>21.4%</span></a><a href="#slice" class="row"><i>06</i><b>切片图</b><div>43</div><span class="measure "><s><span style="width:40.799%"></span></s>40.8%</span><span class="measure c"><s><span style="width:26.821%"></span></s>26.8%</span></a><a href="#scatter" class="row"><i>07</i><b>散点图</b><div>188</div><span class="measure "><s><span style="width:86.657%"></span></s>86.7%</span><span class="measure c"><s><span style="width:2.802%"></span></s>2.8%</span></a><a href="#model" class="row"><i>08</i><b>三维模型</b><div>62</div><span class="measure "><s><span style="width:49.53%"></span></s>49.5%</span><span class="measure c"><s><span style="width:26.189%"></span></s>26.2%</span></a><a href="#seismic" class="row"><i>09</i><b>地震剖面</b><div>72</div><span class="measure "><s><span style="width:33.672999999999995%"></span></s>33.7%</span><span class="measure c"><s><span style="width:25.96%"></span></s>26.0%</span></a><a href="#mechanism" class="row"><i>10</i><b>渗流机理</b><div>67</div><span class="measure "><s><span style="width:66.401%"></span></s>66.4%</span><span class="measure c"><s><span style="width:8.579%"></span></s>8.6%</span></a>
+<p class="tnote">表列八类共 843 张。另有 369 张曲线与时序图、120 张影像图和 161 张混合图。多分图按论文内的整张图号计一次。先逐张看缩略图，再放大同类代表图对照。每个案例给出两个可点击的来源。</p>
+<p class="tnote">将长边归一到 640 像素。近白指 RGB 最低通道值至少 245，显色指最高与最低通道值之差至少 40。浅底、白色数据与空值都可能进入近白统计，不能据此判定留白是否合理。</p></div>
+<div class="note"><h3>如何用这本手册</h3><p>先看每页上方的问题，再按右上角提示看图。左侧保留基础稿和修改依据，页脚说明这些做法的适用边界。</p>
+<h3>从证据选择图层</h3><p>单井、剖面和模型要能追到相同层位。切片和地震剖面要能相互定位。散点图应先看样本量，再看拟合。</p>
+<h3>保留合理差异</h3><p>地震剖面中位近白比例为 33.7%，散点图为 86.7%。给不同数据安排不同版式，避免用一个比例评价所有图。</p>
+<a href="#checks">跨图核查　11</a>　　 <a href="#press">投稿检查　12</a><br><a href="#well-obs">测井实测　13</a>　　 <a href="#scatter-obs">岩心孔渗　14</a></div></div><footer><div class="limits">2021 至 2026 年的公开样本，中文来源 770 张，国际来源 723 张。偏向储层、沉积与地球物理，其中单井及垂向柱状类 74 张里有 68 张来自中文期刊，不能推为通用标准。</div><a class="footno" href="#index">02　/　14</a></footer></article><article id="well"><header><a class="id" href="#index"><svg width="33" height="33" viewBox="0 0 36 36" role="img" aria-label="地层标记" fill="none" stroke="currentColor" stroke-linejoin="round"><g stroke-width="2.9"><path d="M2 14 12 8 23 12 34 5"/><path d="M2 20 12 14 23 18 34 11" stroke="#c2653f"/><path d="M2 26 12 20 23 24 34 17"/><path d="M2 32 12 26 23 30 34 23"/></g></svg> Geology Image</a><span>02　/　PLATE 01　　WELL LOG PANEL</span><a href="#index">图件对照　/　目录</a></header><div class="headrow"><h2>单井综合柱状图</h2><div class="stat">同类样本　<span class="num">74</span> 张图　 /　 41 篇论文</div></div>
+<p class="question">沿一条深度线，能否读到同层的每项证据？</p>
+<div class="desk"><aside><h3 class="tag">初稿　/　合成数据</h3><img class="draft" src="../examples/rounds/r1/well.png" alt="单井图基础稿"><p>四条曲线共深度，缺少岩性与层段，读异常时需要来回找刻度。</p>
+<div class="block"><b>修订依据</b><p>先固定深度基准，再排岩性、曲线与取样点。道头给出量程与单位，缺测处断开，离散点用空心符号。</p></div>
+<div class="block"><b>回查结果</b><p>T-02 共 724 个深度样点。Rt 与 Sw 各缺 27 点，各画成两段。孔隙度道另有 17 个合成岩心点。</p></div>
+<div class="block refs"><b>对照论文</b><a href="https://doi.org/10.14027/j.issn.1000-0550.2024.079">沉积学报 <span> · 图 16</span></a><a href="https://doi.org/10.1126/sciadv.adi6594">Science Advances <span> · 图 2</span></a></div></aside>
+<figure class="right"><div class="key"><strong>定稿　/　合成数据</strong><span>看粉砂质泥岩段的曲线空白和孔隙度道的空心点。</span></div><img src="../examples/zh/well.png" alt="单井综合柱状图"></figure></div><footer><div class="limits">若岩心深度与测井深度尚未校准，先保留独立深度道。斜井的测深不能直接替代垂深。</div><a class="footno" href="#index">03　/　14</a></footer></article><article id="section"><header><a class="id" href="#index"><svg width="33" height="33" viewBox="0 0 36 36" role="img" aria-label="地层标记" fill="none" stroke="currentColor" stroke-linejoin="round"><g stroke-width="2.9"><path d="M2 14 12 8 23 12 34 5"/><path d="M2 20 12 14 23 18 34 11" stroke="#c2653f"/><path d="M2 26 12 20 23 24 34 17"/><path d="M2 32 12 26 23 30 34 23"/></g></svg> Geology Image</a><span>02　/　PLATE 02　　WELL CORRELATION</span><a href="#index">图件对照　/　目录</a></header><div class="headrow"><h2>连井地质剖面</h2><div class="stat">同类样本　<span class="num">82</span> 张图　 /　 50 篇论文</div></div>
+<p class="question">层位为什么接在这里，断层两侧有何依据？</p>
+<div class="desk"><aside><h3 class="tag">初稿　/　合成数据</h3><img class="draft" src="../examples/rounds/r1/section.png" alt="连井剖面基础稿"><p>单看五层填色能辨出起伏，难判断层位的井控依据和真实横距。</p>
+<div class="block"><b>修订依据</b><p>按沿线距离排井，断层处分块终止。曲线从井位向右展开，图例单列，垂向放大倍数从成图尺寸复算。</p></div>
+<div class="block"><b>回查结果</b><p>剖面长 9 km，垂向放大 10.58 倍。F1 位于 5.4 km，界面垂向错开 65 m。T-02 的 724 个 GR 值与单井图逐点相同。</p></div>
+<div class="block refs"><b>对照论文</b><a href="https://doi.org/10.11764/j.issn.1672-1926.2023.12.011">天然气地球科学 <span> · 图 2</span></a><a href="https://doi.org/10.1038/s41561-024-01473-7">Nature Geoscience <span> · 图 2</span></a></div></aside>
+<figure class="right"><div class="key"><strong>定稿　/　合成数据</strong><span>沿 T-02 核查 GR，再看 F1 两侧如何错开。</span></div><img src="../examples/zh/section.png" alt="连井地质剖面"></figure></div><footer><div class="limits">本例是直井和垂直断层。斜井、斜断层及离线井应先按实际几何投影，井旁道宽不代表水平距离。</div><a class="footno" href="#index">04　/　14</a></footer></article><article id="map"><header><a class="id" href="#index"><svg width="33" height="33" viewBox="0 0 36 36" role="img" aria-label="地层标记" fill="none" stroke="currentColor" stroke-linejoin="round"><g stroke-width="2.9"><path d="M2 14 12 8 23 12 34 5"/><path d="M2 20 12 14 23 18 34 11" stroke="#c2653f"/><path d="M2 26 12 20 23 24 34 17"/><path d="M2 32 12 26 23 30 34 23"/></g></svg> Geology Image</a><span>02　/　PLATE 03　　ISOPACH MAP</span><a href="#index">图件对照　/　目录</a></header><div class="headrow"><h2>砂层厚度平面图</h2><div class="stat">同类样本　<span class="num">255</span> 张图　 /　 136 篇论文</div></div>
+<p class="question">哪里最厚，哪口井和哪条线可以核对？</p>
+<div class="desk"><aside><h3 class="tag">初稿　/　合成数据</h3><img class="draft" src="../examples/rounds/r1/map.png" alt="平面图基础稿"><p>颜色显示厚度，但井点没有名字，难从平面回到剖面。</p>
+<div class="block"><b>修订依据</b><p>采用等比例投影，属性场托底，等值线、断层、剖面和井点分层叠放。注记冲突时保留观测点和线。</p></div>
+<div class="block"><b>回查结果</b><p>9 × 6 km 局部网格，等值距 5 m，比例尺 2 km。7 个井点中有 5 口落在 A—A′。共避开 5 个冲突注记。</p></div>
+<div class="block refs"><b>对照论文</b><a href="https://doi.org/10.11698/PED.20230635">石油勘探与开发 <span> · 图 3</span></a><a href="https://doi.org/10.1038/s43247-026-03334-0">Communications Earth &amp; Environment <span> · 图 1</span></a></div></aside>
+<figure class="right"><div class="key"><strong>定稿　/　合成数据</strong><span>看 T-01 井位、等值线注记与左下角的标尺。</span></div><img src="../examples/zh/map.png" alt="砂层厚度平面图"></figure></div><footer><div class="limits">本例上砂层厚度跨 F1 连续，顶界深度有落差。属性本身有跳变时应分断块建网，不能只叠一条断层线。</div><a class="footno" href="#index">05　/　14</a></footer></article><article id="slice"><header><a class="id" href="#index"><svg width="33" height="33" viewBox="0 0 36 36" role="img" aria-label="地层标记" fill="none" stroke="currentColor" stroke-linejoin="round"><g stroke-width="2.9"><path d="M2 14 12 8 23 12 34 5"/><path d="M2 20 12 14 23 18 34 11" stroke="#c2653f"/><path d="M2 26 12 20 23 24 34 17"/><path d="M2 32 12 26 23 30 34 23"/></g></svg> Geology Image</a><span>02　/　PLATE 04　　SEISMIC TIME SLICES</span><a href="#index">图件对照　/　目录</a></header><div class="headrow"><h2>地震等时切片</h2><div class="stat">同类样本　<span class="num">43</span> 张图　 /　 28 篇论文</div></div>
+<p class="question">不同时间的颜色强弱能直接比较吗？</p>
+<div class="desk"><aside><h3 class="tag">初稿　/　合成数据</h3><img class="draft" src="../examples/rounds/r1/slice.png" alt="切片图基础稿"><p>每幅独立拉伸色标。1912 ms 的弱振幅看起来容易与强振幅混淆。</p>
+<div class="block"><b>修订依据</b><p>比较同一波场时统一范围、方向、零点与色限。每幅保留井点和剖面位置，只在首幅放井名和比例尺。</p></div>
+<div class="block"><b>回查结果</b><p>四个双程时为 1912、1952、1992、2032 ms。色限统一为 ±0.45。4 组各 91 个交点与剖面振幅全部相同。</p></div>
+<div class="block refs"><b>对照论文</b><a href="https://doi.org/10.11698/PED.20210805">石油勘探与开发 <span> · 图 16</span></a><a href="https://doi.org/10.1038/s41467-024-54692-2">Nature Communications <span> · 图 4</span></a></div></aside>
+<figure class="right"><div class="key"><strong>定稿　/　合成数据</strong><span>比较左上与右上的强度，再沿虚线回到地震剖面。</span></div><img src="../examples/zh/slice.png" alt="地震等时切片"></figure></div><footer><div class="limits">只有同单位、同标定和同处理条件的振幅才宜共享数值尺度。沿层切片还需交代参考层位与偏移窗。</div><a class="footno" href="#index">06　/　14</a></footer></article><article id="scatter"><header><a class="id" href="#index"><svg width="33" height="33" viewBox="0 0 36 36" role="img" aria-label="地层标记" fill="none" stroke="currentColor" stroke-linejoin="round"><g stroke-width="2.9"><path d="M2 14 12 8 23 12 34 5"/><path d="M2 20 12 14 23 18 34 11" stroke="#c2653f"/><path d="M2 26 12 20 23 24 34 17"/><path d="M2 32 12 26 23 30 34 23"/></g></svg> Geology Image</a><span>02　/　PLATE 05　　POROSITY–PERMEABILITY</span><a href="#index">图件对照　/　目录</a></header><div class="headrow"><h2>孔隙度与渗透率交会</h2><div class="stat">同类样本　<span class="num">188</span> 张图　 /　 106 篇论文</div></div>
+<p class="question">趋势来自哪组样本，误差带表示什么？</p>
+<div class="desk"><aside><h3 class="tag">初稿　/　合成数据</h3><img class="draft" src="../examples/rounds/r1/scatter.png" alt="散点图基础稿"><p>只靠两种颜色分组，灰度下不容易区分，图中也看不出各组数量。</p>
+<div class="block"><b>修订依据</b><p>同组共用颜色和点形，边际图给出计数。先审查渗透率正值与检出限，再决定是否拟合及如何变换。</p></div>
+<div class="block"><b>回查结果</b><p>两组各 72 和 56 个样本。合并拟合 log₁₀(k)，R² 为 0.7981。灰带表示回归空间条件均值的逐点 95% 置信带。</p></div>
+<div class="block refs"><b>对照论文</b><a href="https://doi.org/10.11698/PED.20250269">石油勘探与开发 <span> · 图 8</span></a><a href="https://doi.org/10.1038/s41561-025-01717-0">Nature Geoscience <span> · 图 2</span></a></div></aside>
+<figure class="right"><div class="key"><strong>定稿　/　合成数据</strong><span>比较圆点、三角点及两边分组直方图的形状。</span></div><img src="../examples/zh/scatter.png" alt="孔隙度与渗透率交会"></figure></div><footer><div class="limits">合并拟合只作演示。真实数据应核对重复取样与组内、组间差异。不能把均值置信带当作个体预测区间。</div><a class="footno" href="#index">07　/　14</a></footer></article><article id="model"><header><a class="id" href="#index"><svg width="33" height="33" viewBox="0 0 36 36" role="img" aria-label="地层标记" fill="none" stroke="currentColor" stroke-linejoin="round"><g stroke-width="2.9"><path d="M2 14 12 8 23 12 34 5"/><path d="M2 20 12 14 23 18 34 11" stroke="#c2653f"/><path d="M2 26 12 20 23 24 34 17"/><path d="M2 32 12 26 23 30 34 23"/></g></svg> Geology Image</a><span>02　/　PLATE 06　　FAULT-BLOCK MODEL</span><a href="#index">图件对照　/　目录</a></header><div class="headrow"><h2>三维断块地质模型</h2><div class="stat">同类样本　<span class="num">62</span> 张图　 /　 39 篇论文</div></div>
+<p class="question">哪层被揭开了，颜色说的是深度还是岩性？</p>
+<div class="desk"><aside><h3 class="tag">初稿　/　合成数据</h3><img class="draft" src="../examples/rounds/r1/model.png" alt="三维模型基础稿"><p>多个着色面悬在一起，层间关系、属性和空间边界不易读出。</p>
+<div class="block"><b>修订依据</b><p>顶面用一条色标表达深度，侧壁用纹理和分类图例表达地层。用正交投影，并注明方向、尺度与垂向放大。</p></div>
+<div class="block"><b>回查结果</b><p>模型范围 9 × 6 km，垂向放大 8 倍。两断块沿 F1 分开，5 个井点和 y = 3 km 的剖面线落在上砂层顶面。</p></div>
+<div class="block refs"><b>对照论文</b><a href="https://doi.org/10.14027/j.issn.1000-0550.2023.113">沉积学报 <span> · 图 10</span></a><a href="https://doi.org/10.1126/sciadv.adu3661">Science Advances <span> · 图 4</span></a></div></aside>
+<figure class="right"><div class="key"><strong>定稿　/　合成数据</strong><span>顺着 A—A′ 看断层两侧，再读右侧色标的深度方向。</span></div><img src="../examples/zh/model.png" alt="三维断块地质模型"></figure></div><footer><div class="limits">展示模型边界与顶面假设。当前模板采用规则分块网格，不能解决任意断层面、尖灭解释或反演唯一性。</div><a class="footno" href="#index">08　/　14</a></footer></article><article id="seismic"><header><a class="id" href="#index"><svg width="33" height="33" viewBox="0 0 36 36" role="img" aria-label="地层标记" fill="none" stroke="currentColor" stroke-linejoin="round"><g stroke-width="2.9"><path d="M2 14 12 8 23 12 34 5"/><path d="M2 20 12 14 23 18 34 11" stroke="#c2653f"/><path d="M2 26 12 20 23 24 34 17"/><path d="M2 32 12 26 23 30 34 23"/></g></svg> Geology Image</a><span>02　/　PLATE 07　　SEISMIC INTERPRETATION</span><a href="#index">图件对照　/　目录</a></header><div class="headrow"><h2>地震记录与层位解释</h2><div class="stat">同类样本　<span class="num">72</span> 张图　 /　 37 篇论文</div></div>
+<p class="question">去掉解释线，还能从波组看出层位吗？</p>
+<div class="desk"><aside><h3 class="tag">初稿　/　合成数据</h3><img class="draft" src="../examples/rounds/r1/seismic.png" alt="地震剖面基础稿"><p>能看到反射强弱，缺少井位、剖面方向和解释依据。</p>
+<div class="block"><b>修订依据</b><p>未叠解释线的剖面与解释版上下同轴。用统一极性、增益与色标，在断层或资料中断处将层位分段。</p></div>
+<div class="block"><b>回查结果</b><p>示例使用 35 Hz 雷克子波、2500 m/s 恒速模型。两幅共用 ±0.45 色限。上下两条层位各分两段，双程时主刻度 50 ms。</p></div>
+<div class="block refs"><b>对照论文</b><a href="https://doi.org/10.11698/PED.20230550">石油勘探与开发 <span> · 图 3</span></a><a href="https://doi.org/10.1038/s41561-026-02099-7">Nature Geoscience <span> · 图 3</span></a></div></aside>
+<figure class="right"><div class="key"><strong>定稿　/　合成数据</strong><span>对照上下两幅的反射波组与 F1 附近的层位中断。</span></div><img src="../examples/zh/seismic.png" alt="地震记录与层位解释"></figure></div><footer><div class="limits">示例波场按简化模型合成。真实地震解释还需核对采集、处理、极性、井震标定与时深转换。</div><a class="footno" href="#index">09　/　14</a></footer></article><article id="mechanism"><header><a class="id" href="#index"><svg width="33" height="33" viewBox="0 0 36 36" role="img" aria-label="地层标记" fill="none" stroke="currentColor" stroke-linejoin="round"><g stroke-width="2.9"><path d="M2 14 12 8 23 12 34 5"/><path d="M2 20 12 14 23 18 34 11" stroke="#c2653f"/><path d="M2 26 12 20 23 24 34 17"/><path d="M2 32 12 26 23 30 34 23"/></g></svg> Geology Image</a><span>02　/　PLATE 08　　GAS FLOW SCHEMATIC</span><a href="#index">图件对照　/　目录</a></header><div class="headrow"><h2>致密砂岩气藏压裂水平井</h2><div class="stat">同类样本　<span class="num">67</span> 张图　 /　 58 篇论文</div></div>
+<p class="question">气从哪里来，沿什么通道到达出口？</p>
+<div class="desk"><aside><h3 class="tag">图像版　/　概念示意</h3><img class="draft" src="../media/flow-concept.png" alt="渗流机理基础稿"><p>图像版结合独立图例和三级流向。左端保持椭圆开口，右端封闭。</p>
+<div class="block"><b>修订依据</b><p>按生产工况依次检查基质供气、缝内汇流、井筒产出。管口用轮廓表示，箭头只表示运动方向。</p></div>
+<div class="block"><b>回查结果</b><p>三处双翼裂缝。上翼向下、下翼向上汇入井筒，白箭头在管内指向左侧。图内无大标题，下方是独立图例。</p></div>
+<div class="block refs"><b>对照论文</b><a href="https://doi.org/10.11764/j.issn.1672-1926.2023.12.002">天然气地球科学 <span> · 图 5</span></a><a href="https://doi.org/10.1038/s41467-026-71541-6">Nature Communications <span> · 图 7</span></a></div></aside>
+<figure class="right"><div class="key"><strong>参数绘制　/　概念示意</strong><span>沿蓝、橙、白三类箭头读到左端椭圆管口。</span></div><img src="../examples/zh/mechanism.png" alt="致密砂岩气藏压裂水平井"></figure></div><footer><div class="limits">两幅都属定性概念图。箭头数量和长度不代表实测流量，缝宽不代表实际开度。注入工况要重新推导方向。</div><a class="footno" href="#index">10　/　14</a></footer></article><article id="checks"><header><a class="id" href="#index"><svg width="33" height="33" viewBox="0 0 36 36" role="img" aria-label="地层标记" fill="none" stroke="currentColor" stroke-linejoin="round"><g stroke-width="2.9"><path d="M2 14 12 8 23 12 34 5"/><path d="M2 20 12 14 23 18 34 11" stroke="#c2653f"/><path d="M2 26 12 20 23 24 34 17"/><path d="M2 32 12 26 23 30 34 23"/></g></svg> Geology Image</a><span>03　/　CHECK THE TIES</span><a href="#index">跨图核查　/　目录</a></header><div class="headrow"><h2>把一套图当作一份证据核对</h2><div class="stat">三处独立读数　 /　 合成示例</div></div>
+<p class="sub">原始表保留更高精度。下面从相同井位、断层两侧和切片交线取数，按展示精度对齐。回查从文件入手，避免靠目测估读小数。</p>
+<div class="trip">
+<section><h3>01　井厚能否回到平面图</h3><img alt="砂层厚度图" src="../examples/zh/map.png"><table><tr><th>T-02 井</th><th>深度或厚度 / m</th></tr>
+<tr><td>上砂层顶</td><td>2404.48946</td></tr><tr><td>上砂层底</td><td>2428.31387</td></tr><tr><td>两者之差</td><td>23.82441</td></tr><tr><td>网格值</td><td>23.82441</td></tr></table>
+<p>在平面坐标 (3.35, 3.00) km 读取厚度。该井为直井，层厚可由两个垂深相减。T-02 的 724 个 GR 值也能在连井剖面逐点核对。</p></section>
+<section><h3>02　断层两侧是否错接</h3><img alt="沿断层的模型" src="../examples/zh/model.png"><table><tr><th>上砂层顶</th><th>剖面 / m</th><th>模型 / m</th></tr>
+<tr><td>西侧</td><td>2451.731</td><td>2451.731</td></tr><tr><td>东侧</td><td>2516.731</td><td>2516.731</td></tr><tr><td>高差绝对值</td><td>65.000</td><td>65.000</td></tr><tr><td>垂向放大</td><td>10.58 倍</td><td>8.00 倍</td></tr></table>
+<p>在 (5.40, 3.00) km 分断块取值。两幅图的垂向放大不同，图上落差不宜用毫米直接比较。这里计算的是界面垂向高差。</p></section>
+<section><h3>03　平面与纵向能否对位</h3><img alt="等时切片" src="../examples/zh/slice.png"><table><tr><th>双程时 / ms</th><th>切片振幅</th><th>剖面振幅</th></tr>
+<tr><td>1912</td><td>-0.040889</td><td>-0.040889</td></tr><tr><td>1952</td><td>-0.141854</td><td>-0.141854</td></tr><tr><td>1992</td><td>-0.033277</td><td>-0.033277</td></tr><tr><td>2032</td><td>0.017071</td><td>0.017071</td></tr></table>
+<p>上表取 (4.80, 3.00) km 处的相对振幅。沿 A—A′ 仅比较重合采样点。4 个时刻各 91 点，共 364 点，无需插值。</p></section>
+</div><footer><div class="limits">数据可从项目 examples/zh/inputs 中的井、地图、剖面、模型和切片表格复算。示例约束只适用于本组合成数据。</div><a class="footno" href="#index">11　/　14</a></footer></article><article id="press"><header><a class="id" href="#index"><svg width="33" height="33" viewBox="0 0 36 36" role="img" aria-label="地层标记" fill="none" stroke="currentColor" stroke-linejoin="round"><g stroke-width="2.9"><path d="M2 14 12 8 23 12 34 5"/><path d="M2 20 12 14 23 18 34 11" stroke="#c2653f"/><path d="M2 26 12 20 23 24 34 17"/><path d="M2 32 12 26 23 30 34 23"/></g></svg> Geology Image</a><span>04　/　FINAL SIZE & SUBMISSION</span><a href="#index">投稿检查　/　目录</a></header><div class="headrow"><h2>交稿前，按成品尺寸再读一次</h2><div class="stat">检查基准　 /　 2026.12.27</div></div>
+<p class="sub">SCI、EI、中文核心是收录体系。具体版面要求看目标期刊与稿件类型。预设用于试排，投稿前应核对当期指南。</p>
+<div class="chk"><section><h3><b>01</b>先确认数据和解释边界</h3><p>查井名、地层、采样单位、坐标、深度基准和方向。明确哪些线来自测量，哪些是解释，哪些区域没有控制。</p></section><section><h3><b>02</b>按实际刊物确定字级</h3><p>先定稿件类型和纸面栏宽，再选字号和线宽。散点符号在成品尺寸要能区分，图内避免重复图题。</p></section><section><h3><b>03</b>把数值与颜色逐项核对</h3><p>同量同处理才共用色标。沿网格和层位至少查三处。对数量核对正值、检出限与拟合空间。核对所有比例尺。</p></section><section><h3><b>04</b>单独检查灰度与缩印</h3><p>关掉颜色，辨认点形、线型和纹理。正负振幅同灰时，重新按数值生成单调灰阶版并写明极性。</p></section><section><h3><b>05</b>交付能重画的源文件</h3><p>保留 CSV、设置、图注和审计记录。打开 SVG 选取文字，打开 PDF 检查字体和页幅。栅格场需要原网格。</p></section><section><h3><b>06</b>核对许可与来源</h3><p>机理图、生成式插画、观测数据图分开管理。核对期刊图像政策与授权。涉及现实地理边界时另核底图和审图要求。</p></section></div>
+<div class="rack"><h3>期刊入口与政策</h3><p>示例提供中文 180 mm 与英文 183 mm 两种排法。手册为并排阅读缩放，终版尺寸以单独的图件 PDF 为准。生成式图片的许可和披露要求请单独核实。</p>
+<a href="https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/">Nature 图件规格</a><a href="https://www.geosociety.org/publications/author-information/figure-guidelines">GSA 制图指南</a><a href="https://www.cpedm.com/CN/column/column5.shtml">石油勘探与开发</a><a href="https://www.geog.com.cn/CN/column/column2269.shtml">地理学报</a><a href="https://www.nature.com/nature/editorial-policies/ai">Nature 图像政策</a><a href="https://spj.science.org/content/page/science-journals-editorial-policies">Science 编辑政策</a></div><footer><div class="limits">封面为生成式宣传插画。第 10 页左侧为生成式概念图，右侧按几何规则绘制。第 3 至 9 页为合成数据。第 13、14 页为公开实测数据。</div><a class="footno" href="#index">12　/　14</a></footer></article><article id="well-obs"><header><a class="id" href="#index"><svg width="33" height="33" viewBox="0 0 36 36" role="img" aria-label="地层标记" fill="none" stroke="currentColor" stroke-linejoin="round"><g stroke-width="2.9"><path d="M2 14 12 8 23 12 34 5"/><path d="M2 20 12 14 23 18 34 11" stroke="#c2653f"/><path d="M2 26 12 20 23 24 34 17"/><path d="M2 32 12 26 23 30 34 23"/></g></svg> Geology Image</a><span>05　/　OBSERVED DATA　01</span><a href="#index">实测数据　/　目录</a></header><div class="headrow"><h2>不同测井道的覆盖范围</h2><div class="stat">3,850 个深度样点　/　间隔 0.02 m</div></div>
+<p class="question">一口井里，六条曲线的记录起止都一样吗？</p><div class="desk">
+<aside><h3 class="tag">初稿　/　实测资料</h3><img alt="原始排版" src="../examples/observed/initial/well.png" class="draft"><p>总伽马、钾、铀、钍有完整记录。右侧两道的大片空白可能被误认为漏画。</p>
+<div class="block"><b>修订依据</b><p>保留 0.42 至 77.40 m 全段。原表连续为空的长段标明无读数。曲线断开，不补值。不根据曲线颜色推定岩性。</p></div>
+<div class="block"><b>回查结果</b><p>纵波速度 1,450 个值，覆盖 44.42 至 73.40 m。深电阻率 930 个值，覆盖 56.38 至 74.96 m。两道各有一段连续记录。</p></div>
+<div class="block refs"><b>原始数据与许可</b><p style="font-size:8.2pt;line-height:1.4;text-align:left">Zeeden, C., Ulfers, A., Wonik, T. &amp; Grelle, T. (2026). <a href="https://doi.org/10.1594/PANGAEA.995769" style="line-height:1.4;display:inline">Downhole logging data from DOVE-ICDP borehole 5068_H at Lichtenegg</a>. PANGAEA · <a href="https://creativecommons.org/licenses/by/4.0/" style="display:inline">CC BY 4.0</a></p></div></aside>
+<figure class="right"><div class="key"><strong>DOVE-ICDP 5068_H</strong><span>分别检查深度、原始单位和两道缺测范围。</span></div><img src="../examples/observed/zh/well.png" alt="不同测井道的覆盖范围"></figure></div><footer><div class="limits">选取深度及六个观测列，按原值排版。深度含义与采样间隔沿用该数据集，未转换为海平面以下垂深。</div><a class="footno" href="#index">13　/　14</a></footer></article><article id="scatter-obs"><header><a class="id" href="#index"><svg width="33" height="33" viewBox="0 0 36 36" role="img" aria-label="地层标记" fill="none" stroke="currentColor" stroke-linejoin="round"><g stroke-width="2.9"><path d="M2 14 12 8 23 12 34 5"/><path d="M2 20 12 14 23 18 34 11" stroke="#c2653f"/><path d="M2 26 12 20 23 24 34 17"/><path d="M2 32 12 26 23 30 34 23"/></g></svg> Geology Image</a><span>05　/　OBSERVED DATA　02</span><a href="#index">实测数据　/　目录</a></header><div class="headrow"><h2>同一围压下的孔渗分布</h2><div class="stat">17 个样品　/　静水围压 3.4 MPa</div></div>
+<p class="question">同一岩心在八级围压下测量，样本量应该怎样数？</p><div class="desk">
+<aside><h3 class="tag">初稿　/　实测资料</h3><img alt="原始排版" src="../examples/observed/initial/scatter.png" class="draft"><p>初稿区分了五种点形，但符号偏小，第五组图例被挤到了下一行。</p>
+<div class="block"><b>修订依据</b><p>固定资料齐全的 3.4 MPa 档，保留全部 17 个编号。按后缀分组，放大点形，五组图例同排。小样本只展示观测，不加拟合。</p></div>
+<div class="block"><b>回查结果</b><p>原表 136 行，有 111 对孔渗读数，含 5 个渗透率零值。选定围压下数值均为正，范围为 0.000391 至 85.6 mD。</p></div>
+<div class="block refs"><b>原始数据与许可</b><p style="font-size:8.2pt;line-height:1.4;text-align:left">Firdaus, G. &amp; Prasad, M. (2021). <a href="https://doi.org/10.1594/PANGAEA.933114" style="line-height:1.4;display:inline">Pressure-dependent porosity and permeability of Bakken Petroleum System cores</a>. PANGAEA · <a href="https://creativecommons.org/licenses/by/4.0/" style="display:inline">CC BY 4.0</a></p></div></aside>
+<figure class="right"><div class="key"><strong>BAKKEN PETROLEUM SYSTEM</strong><span>看右下方两个接近的三角点及五组样本量。</span></div><img src="../examples/observed/zh/scatter.png" alt="同一围压下的孔渗分布"></figure></div><footer><div class="limits">按围压选择记录并重绘，保留每个编号及数值。若研究压力响应应回到原表保留配对关系，另行核清零值含义。</div><a class="footno" href="#index">14　/　14</a></footer></article></body></html>
