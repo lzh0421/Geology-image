@@ -1,0 +1,8 @@
+Synthetic example only. These are not observations.
+Composite log of T-02. Hollow symbols denote simulated core values. Gaps indicate missing data.
+Vertical reference is TVDSS. Positive down.
+Gamma ray (GR)   0.0–160.0 API   linear
+Resistivity (Rt)   0.3–500.0 Ω·m   log
+Porosity (PHI)   0.0–24.0 %   linear
+Water saturation (Sw)   0.0–100.0 %   linear
+Curves break at nulls and gaps above 1 m.

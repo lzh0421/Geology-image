@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "kind": "model",
+  "synthetic": true,
+  "data": "model.csv",
+  "caption": {
+    "zh": "砂泥岩层状构造模型。移去顶板，顶面为上砂层顶界，下部露出两个断块。",
+    "en": "Layered structural model with cap removed. Upper sandstone top and two fault blocks are exposed."
+  },
+  "datum": {
+    "zh": "海平面以下垂深",
+    "en": "TVDSS"
+  },
+  "wells": [
+    {
+      "id": "T-01",
+      "x": 1.15,
+      "y": 3.0
+    },
+    {
+      "id": "T-02",
+      "x": 3.35,
+      "y": 3.0
+    },
+    {
+      "id": "T-03",
+      "x": 4.82,
+      "y": 3.0
+    },
+    {
+      "id": "T-04",
+      "x": 6.73,
+      "y": 3.0
+    },
+    {
+      "id": "T-05",
+      "x": 8.25,
+      "y": 3.0
+    }
+  ],
+  "layers": [
+    {
+      "name": {
+        "zh": "顶板泥岩",
+        "en": "Cap mudstone"
+      },
+      "lith": "mud"
+    },
+    {
+      "name": {
+        "zh": "上砂层",
+        "en": "Upper sandstone"
+      },
+      "lith": "sand"
+    },
+    {
+      "name": {
+        "zh": "粉砂质泥岩",
+        "en": "Silty mudstone"
+      },
+      "lith": "silt"
+    },
+    {
+      "name": {
+        "zh": "下砂层",
+        "en": "Lower sandstone"
+      },
+      "lith": "fine"
+    },
+    {
+      "name": {
+        "zh": "底板泥岩",
+        "en": "Basal mudstone"
+      },
+      "lith": "mud"
+    }
+  ],
+  "fault": "F1",
+  "horizontal_unit": "km",
+  "depth_unit": "m",
+  "crs": {
+    "zh": "局部千米网格",
+    "en": "Local kilometre grid"
+  },
+  "expose": 1,
+  "north_up": true,
+  "section_y": 3.0,
+  "ends": [
+    "A",
+    "A′"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "kind": "slice",
+  "synthetic": true,
+  "csv_sha256": "47ad758a053aae8108883a9404397147ffdfea2ec29b7894e17159949d8f153a",
+  "spec_sha256": "0b447da751521dc5a9c59823f440f215c2b366c02de6a160e3e1986547f611cd",
+  "row_count": 21901,
+  "warnings": [],
+  "data_bounds": {
+    "x": [
+      0.0,
+      9.0
+    ],
+    "y": [
+      0.0,
+      6.0
+    ],
+    "s0": [
+      -0.062476,
+      0.140592
+    ],
+    "s1": [
+      -0.368094,
+      0.42164
+    ],
+    "s2": [
+      -0.303252,
+      0.367103
+    ],
+    "s3": [
+      -0.367412,
+      0.326398
+    ]
+  },
+  "missing": {
+    "x": 0,
+    "y": 0,
+    "s0": 0,
+    "s1": 0,
+    "s2": 0,
+    "s3": 0
+  },
+  "slice_mode": "time",
+  "grid_nx_ny": [
+    181,
+    121
+  ],
+  "renderer": "1.0.0",
+  "render_dpi": 210,
+  "profile": "nature",
+  "well_ids": [
+    "T-01",
+    "T-02",
+    "T-03",
+    "T-04",
+    "T-05"
+  ],
+  "color_limits": [
+    -0.45,
+    0.45
+  ],
+  "shared_scale": true,
+  "zero_centred": true,
+  "axis_ratio": 1,
+  "levels": [
+    1912,
+    1952,
+    1992,
+    2032
+  ],
+  "north_up": true,
+  "lang": "en",
+  "width_mm": 183.0,
+  "height_mm": 157.922,
+  "fonts": [
+    "Arial",
+    "Microsoft YaHei",
+    "DejaVu Sans"
+  ],
+  "level_captions": [
+    "TWT  1912 ms",
+    "TWT  1952 ms",
+    "TWT  1992 ms",
+    "TWT  2032 ms"
+  ],
+  "scale_bar_km": 2,
+  "bar_fraction_x": 0.2222222222222222,
+  "section_trace": [
+    [
+      0.0,
+      3.0
+    ],
+    [
+      9.0,
+      3.0
+    ]
+  ],
+  "panel_labels": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "panel_font_pt": [
+    8.0,
+    8.0,
+    8.0,
+    8.0
+  ],
+  "symbol_conflicts": [],
+  "min_font_pt": 5.67,
+  "max_font_pt": 7.0,
+  "overflow": [],
+  "label_overlap_candidates": [],
+  "outputs": {
+    "slice.png": "f2cdcbc8130201bfdbb819a3b1a085027a1f5d35fccd03b34768f4cd0cea5167",
+    "slice.svg": "1bd77f70eddf6ca08b99caf5eba23b81059c79fcca98798032418abb8ef39de6",
+    "slice.pdf": "22039d4d500b75e6afde95208d8282e0116b542a32fddaed03f3069f94a91be1",
+    "slice.caption.txt": "62a352afda1349a1c006bc8ce46614f29170c6d537240b7cefc7b0a18ccda482"
+  },
+  "review": "layout checks clear; review scientific content"
+}

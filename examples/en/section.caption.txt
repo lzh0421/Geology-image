@@ -1,0 +1,6 @@
+Synthetic example only. These are not observations.
+Well correlation along A–A′. Vertical wells, local easting and separate fault blocks.
+Vertical reference is TVDSS. Positive down.
+Vertical exaggeration is 10.58×.
+Gamma ray (GR) increases to the right of each well. The left edge ties the well. Track width is a graphical scale.
+Grid reference is Local kilometre grid

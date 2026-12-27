@@ -1,0 +1,5 @@
+Synthetic example only. These are not observations.
+Upper sandstone thickness. A–A′ marks the section trace on a local, north-up kilometre grid.
+Grid reference is Local kilometre grid
+Contour interval is 5 m.
+Upper sandstone thickness (m) display range is 5 – 45

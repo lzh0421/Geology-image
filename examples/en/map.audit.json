@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "kind": "map",
+  "synthetic": true,
+  "csv_sha256": "084d16fb6e6d51f48b58341e1638aeed1e49f08e3e0e099efd3e8e9dd717b886",
+  "spec_sha256": "12c38a970a8e572d78384205c8a9dc52d19360fd7166790eb7bffce57b9ad1f4",
+  "row_count": 21901,
+  "warnings": [],
+  "data_bounds": {
+    "x": [
+      0.0,
+      9.0
+    ],
+    "y": [
+      0.0,
+      6.0
+    ],
+    "value": [
+      7.512979,
+      44.164477
+    ]
+  },
+  "missing": {
+    "x": 0,
+    "y": 0,
+    "value": 0
+  },
+  "grid_nx_ny": [
+    181,
+    121
+  ],
+  "renderer": "1.0.0",
+  "render_dpi": 210,
+  "profile": "nature",
+  "well_ids": [
+    "T-01",
+    "T-02",
+    "T-03",
+    "T-04",
+    "T-05",
+    "T-06",
+    "T-07"
+  ],
+  "lang": "en",
+  "width_mm": 183.0,
+  "height_mm": 124.372,
+  "fonts": [
+    "Arial",
+    "Microsoft YaHei",
+    "DejaVu Sans"
+  ],
+  "color_limits": [
+    5,
+    45
+  ],
+  "axis_ratio": 1,
+  "north_up": true,
+  "suppressed_contour_labels": 5,
+  "contour_interval": 5,
+  "scale_bar_km": 2,
+  "bar_fraction_x": 0.2222222222222222,
+  "panel_labels": [],
+  "panel_font_pt": [],
+  "symbol_conflicts": [],
+  "min_font_pt": 5.67,
+  "max_font_pt": 7.0,
+  "overflow": [],
+  "label_overlap_candidates": [],
+  "outputs": {
+    "map.png": "ef87ee0145afbed30eb9e8dc223628cfff2aea26da2234e05a47e5fb2351ccdd",
+    "map.svg": "979d466182cfd0897f63d8befeaede97e6262406964f41c080c6dc58c45797c4",
+    "map.pdf": "a89572a504f376f2ba6bb8eeda91a23354f139f44c63e0e2e04e4bf2c5ce42d3",
+    "map.caption.txt": "9ba7e1382db43f8ea131668529f552376bfaf7b5b357c1f5395ec831ba0793af"
+  },
+  "review": "layout checks clear; review scientific content"
+}

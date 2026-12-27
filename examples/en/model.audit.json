@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "kind": "model",
+  "synthetic": true,
+  "csv_sha256": "bd1c56ecda70da155a0aecf0ec9d50f4908d1726fee966f8ab2e1d4d684c0d0c",
+  "spec_sha256": "32d49eb794797333d490648a93b863ab875181283fc34ec26a9d8474a8623f03",
+  "row_count": 2542,
+  "warnings": [],
+  "data_bounds": {
+    "x": [
+      0.0,
+      9.0
+    ],
+    "y": [
+      0.0,
+      6.0
+    ],
+    "z0": [
+      2364.382052,
+      2540.304835
+    ],
+    "z1": [
+      2402.318633,
+      2574.931456
+    ],
+    "z2": [
+      2417.554894,
+      2593.16975
+    ],
+    "z3": [
+      2436.668636,
+      2613.363668
+    ],
+    "z4": [
+      2476.736277,
+      2652.885455
+    ],
+    "z5": [
+      2508.933693,
+      2703.887905
+    ]
+  },
+  "missing": {
+    "x": 0,
+    "y": 0,
+    "z0": 0,
+    "z1": 0,
+    "z2": 0,
+    "z3": 0,
+    "z4": 0,
+    "z5": 0
+  },
+  "blocks": 2,
+  "contact_count": 1,
+  "renderer": "1.0.0",
+  "render_dpi": 210,
+  "profile": "nature",
+  "well_ids": [
+    "T-01",
+    "T-02",
+    "T-03",
+    "T-04",
+    "T-05"
+  ],
+  "lang": "en",
+  "width_mm": 183.0,
+  "height_mm": 117.933,
+  "fonts": [
+    "Arial",
+    "Microsoft YaHei",
+    "DejaVu Sans"
+  ],
+  "vertical_exaggeration": 8.0,
+  "projection": "orthographic",
+  "azimuth_parameter_deg": 31,
+  "elevation_deg": 28,
+  "exposed_horizon": 1,
+  "mesh_shape": [
+    [
+      41,
+      37
+    ],
+    [
+      41,
+      25
+    ]
+  ],
+  "depth_color_limits": [
+    2400.0,
+    2575.0
+  ],
+  "section_y": 3.0,
+  "depth_increases_down": true,
+  "fault_count": 1,
+  "plotted_wells": 5,
+  "panel_labels": [],
+  "panel_font_pt": [],
+  "symbol_conflicts": [],
+  "min_font_pt": 5.67,
+  "max_font_pt": 7.0,
+  "overflow": [],
+  "label_overlap_candidates": [],
+  "outputs": {
+    "model.png": "f92a924c9126acda80e487b11cf08b863812873eb1b98c2c035ea1c2be5e1ff4",
+    "model.svg": "37dbe8d10d54de7edf159f5ea8c63d066f776b07fe615938f055509b911d2175",
+    "model.pdf": "890b04c50d10673f439f18dbc3b1e047903635c1f98054c3e511b30a2b460cb4",
+    "model.caption.txt": "9ad2ccb188e60402b2ada466ca8c9d8b9344e4bc006e1d73749099e49703a96d"
+  },
+  "review": "layout checks clear; review scientific content"
+}

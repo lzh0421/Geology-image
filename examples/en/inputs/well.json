@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "kind": "well",
+  "synthetic": true,
+  "data": "well.csv",
+  "caption": {
+    "zh": "T-02 井综合柱状图。孔隙度道的空心点表示独立列出的合成岩心值，曲线空白为缺测。",
+    "en": "Composite log of T-02. Hollow symbols denote simulated core values. Gaps indicate missing data."
+  },
+  "well": "T-02",
+  "datum": {
+    "zh": "海平面以下垂深",
+    "en": "TVDSS"
+  },
+  "unit": "m",
+  "tracks": [
+    {
+      "column": "gr",
+      "name": {
+        "zh": "自然伽马",
+        "en": "Gamma ray"
+      },
+      "short": "GR",
+      "unit": "API",
+      "limits": [
+        0,
+        160
+      ],
+      "color": "#175D55"
+    },
+    {
+      "column": "rt",
+      "name": {
+        "zh": "真电阻率",
+        "en": "Resistivity"
+      },
+      "short": "Rt",
+      "unit": "Ω·m",
+      "limits": [
+        0.3,
+        500
+      ],
+      "scale": "log",
+      "color": "#9A421F"
+    },
+    {
+      "column": "phi",
+      "name": {
+        "zh": "孔隙度",
+        "en": "Porosity"
+      },
+      "short": "PHI",
+      "unit": "%",
+      "limits": [
+        0,
+        24
+      ],
+      "color": "#17689A",
+      "samples": {
+        "name": {
+          "zh": "岩心孔隙度",
+          "en": "Core porosity"
+        },
+        "values": [
+          [
+            2371.0,
+            4.086
+          ],
+          [
+            2381.25,
+            4.625
+          ],
+          [
+            2391.5,
+            5.739
+          ],
+          [
+            2401.75,
+            6.436
+          ],
+          [
+            2412.0,
+            13.517
+          ],
+          [
+            2422.25,
+            15.32
+          ],
+          [
+            2432.5,
+            4.486
+          ],
+          [
+            2442.75,
+            5.138
+          ],
+          [
+            2453.0,
+            9.854
+          ],
+          [
+            2463.25,
+            12.221
+          ],
+          [
+            2473.5,
+            11.987
+          ],
+          [
+            2483.75,
+            12.771
+          ],
+          [
+            2494.0,
+            12.47
+          ],
+          [
+            2504.25,
+            6.983
+          ],
+          [
+            2514.5,
+            2.309
+          ],
+          [
+            2524.75,
+            4.462
+          ],
+          [
+            2535.0,
+            6.011
+          ]
+        ]
+      }
+    },
+    {
+      "column": "sw",
+      "name": {
+        "zh": "含水饱和度",
+        "en": "Water saturation"
+      },
+      "short": "Sw",
+      "unit": "%",
+      "limits": [
+        0,
+        100
+      ],
+      "color": "#514585"
+    }
+  ],
+  "beds": [
+    {
+      "top": 2365.82329,
+      "base": 2404.48946,
+      "name": {
+        "zh": "顶板泥岩",
+        "en": "Cap mudstone"
+      },
+      "lith": "mud"
+    },
+    {
+      "top": 2404.48946,
+      "base": 2428.31387,
+      "name": {
+        "zh": "上砂层",
+        "en": "Upper sandstone"
+      },
+      "lith": "sand"
+    },
+    {
+      "top": 2428.31387,
+      "base": 2448.64885,
+      "name": {
+        "zh": "粉砂质泥岩",
+        "en": "Silty mudstone"
+      },
+      "lith": "silt"
+    },
+    {
+      "top": 2448.64885,
+      "base": 2497.66256,
+      "name": {
+        "zh": "下砂层",
+        "en": "Lower sandstone"
+      },
+      "lith": "fine"
+    },
+    {
+      "top": 2497.66256,
+      "base": 2547.93833,
+      "name": {
+        "zh": "底板泥岩",
+        "en": "Basal mudstone"
+      },
+      "lith": "mud"
+    }
+  ]
+}

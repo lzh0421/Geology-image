@@ -1,0 +1,7 @@
+Synthetic example only. These are not observations.
+Synthetic post-stack section along A–A′. Constant velocity 2500 m/s, 35 Hz Ricker wavelet and positive peak polarity.
+Polarity convention is positive peak
+Relative amplitude display range is -0.45 – 0.45
+a / b show the unpicked section and its interpretation using identical axes and amplitudes. Picks are segmented at discontinuities.
+Top of upper sand – Constant-velocity model horizon
+Base of lower sand – Constant-velocity model horizon

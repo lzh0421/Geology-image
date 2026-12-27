@@ -1,0 +1,6 @@
+Synthetic example only. These are not observations.
+Layered structural model with cap removed. Upper sandstone top and two fault blocks are exposed.
+Vertical reference is TVDSS. Positive down.
+Vertical exaggeration is 8.00×.
+Grid reference is Local kilometre grid
+Dashed line, section trace. Circles, wells.

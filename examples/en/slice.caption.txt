@@ -1,0 +1,6 @@
+Synthetic example only. These are not observations.
+Time slices through the synthetic seismic volume. All panels share a symmetric amplitude scale.
+Grid reference is Local kilometre grid
+Polarity convention is positive peak
+Relative amplitude display range is -0.45 – 0.45
+Dashed line, section trace. Circles, wells.

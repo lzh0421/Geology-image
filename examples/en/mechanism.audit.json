@@ -1,0 +1,545 @@
+{
+  "kind": "mechanism",
+  "schema": 1,
+  "synthetic": null,
+  "conceptual": true,
+  "observations": false,
+  "stages": 3,
+  "outlet": "left",
+  "warnings": [],
+  "renderer": "1.0.0",
+  "render_dpi": 210,
+  "profile": "nature",
+  "well_ids": [],
+  "lang": "en",
+  "width_mm": 183.0,
+  "height_mm": 115.9,
+  "fonts": [
+    "Arial",
+    "Microsoft YaHei",
+    "DejaVu Sans"
+  ],
+  "geometry_mm": {
+    "centre_y": 56,
+    "fractures_x": [
+      48.0,
+      90.0,
+      132.0
+    ],
+    "open_ellipse_x": 6.0,
+    "rounded_cap_x": 174.0
+  },
+  "arrows": [
+    {
+      "role": "matrix",
+      "start": [
+        34.0,
+        48.0
+      ],
+      "end": [
+        42.992912615467276,
+        48.0
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        62.0,
+        48.0
+      ],
+      "end": [
+        53.007087384532724,
+        48.0
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        34.0,
+        39.6
+      ],
+      "end": [
+        43.1658883600077,
+        39.6
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        62.0,
+        39.6
+      ],
+      "end": [
+        52.8341116399923,
+        39.6
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        34.0,
+        31.2
+      ],
+      "end": [
+        43.981163207011136,
+        31.2
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        62.0,
+        31.2
+      ],
+      "end": [
+        52.018836792988864,
+        31.2
+      ]
+    },
+    {
+      "role": "fracture",
+      "start": [
+        48.0,
+        35.7
+      ],
+      "end": [
+        48.0,
+        51.5
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        34.0,
+        64.0
+      ],
+      "end": [
+        42.992912615467276,
+        64.0
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        62.0,
+        64.0
+      ],
+      "end": [
+        53.007087384532724,
+        64.0
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        34.0,
+        72.4
+      ],
+      "end": [
+        43.1658883600077,
+        72.4
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        62.0,
+        72.4
+      ],
+      "end": [
+        52.8341116399923,
+        72.4
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        34.0,
+        80.8
+      ],
+      "end": [
+        43.981163207011136,
+        80.8
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        62.0,
+        80.8
+      ],
+      "end": [
+        52.018836792988864,
+        80.8
+      ]
+    },
+    {
+      "role": "fracture",
+      "start": [
+        48.0,
+        76.3
+      ],
+      "end": [
+        48.0,
+        60.5
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        76.0,
+        48.0
+      ],
+      "end": [
+        84.5076184679784,
+        48.0
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        104.0,
+        48.0
+      ],
+      "end": [
+        95.4923815320216,
+        48.0
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        76.0,
+        39.6
+      ],
+      "end": [
+        84.89046303681269,
+        39.6
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        104.0,
+        39.6
+      ],
+      "end": [
+        95.10953696318731,
+        39.6
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        76.0,
+        31.2
+      ],
+      "end": [
+        86.09274507066681,
+        31.2
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        104.0,
+        31.2
+      ],
+      "end": [
+        93.90725492933319,
+        31.2
+      ]
+    },
+    {
+      "role": "fracture",
+      "start": [
+        90.0,
+        35.7
+      ],
+      "end": [
+        90.0,
+        51.5
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        76.0,
+        64.0
+      ],
+      "end": [
+        84.5076184679784,
+        64.0
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        104.0,
+        64.0
+      ],
+      "end": [
+        95.4923815320216,
+        64.0
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        76.0,
+        72.4
+      ],
+      "end": [
+        84.89046303681269,
+        72.4
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        104.0,
+        72.4
+      ],
+      "end": [
+        95.10953696318731,
+        72.4
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        76.0,
+        80.8
+      ],
+      "end": [
+        86.09274507066681,
+        80.8
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        104.0,
+        80.8
+      ],
+      "end": [
+        93.90725492933319,
+        80.8
+      ]
+    },
+    {
+      "role": "fracture",
+      "start": [
+        90.0,
+        76.3
+      ],
+      "end": [
+        90.0,
+        60.5
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        118.0,
+        48.0
+      ],
+      "end": [
+        127.00120271137733,
+        48.0
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        146.0,
+        48.0
+      ],
+      "end": [
+        136.99879728862265,
+        48.0
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        118.0,
+        39.6
+      ],
+      "end": [
+        127.11684565234472,
+        39.6
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        146.0,
+        39.6
+      ],
+      "end": [
+        136.88315434765528,
+        39.6
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        118.0,
+        31.2
+      ],
+      "end": [
+        127.94090996045041,
+        31.2
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        146.0,
+        31.2
+      ],
+      "end": [
+        136.05909003954957,
+        31.2
+      ]
+    },
+    {
+      "role": "fracture",
+      "start": [
+        132.0,
+        35.7
+      ],
+      "end": [
+        132.0,
+        51.5
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        118.0,
+        64.0
+      ],
+      "end": [
+        127.00120271137733,
+        64.0
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        146.0,
+        64.0
+      ],
+      "end": [
+        136.99879728862265,
+        64.0
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        118.0,
+        72.4
+      ],
+      "end": [
+        127.11684565234472,
+        72.4
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        146.0,
+        72.4
+      ],
+      "end": [
+        136.88315434765528,
+        72.4
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        118.0,
+        80.8
+      ],
+      "end": [
+        127.94090996045041,
+        80.8
+      ]
+    },
+    {
+      "role": "matrix",
+      "start": [
+        146.0,
+        80.8
+      ],
+      "end": [
+        136.05909003954957,
+        80.8
+      ]
+    },
+    {
+      "role": "fracture",
+      "start": [
+        132.0,
+        76.3
+      ],
+      "end": [
+        132.0,
+        60.5
+      ]
+    },
+    {
+      "role": "wellbore",
+      "start": [
+        33.75,
+        56.0
+      ],
+      "end": [
+        20.25,
+        56.0
+      ]
+    },
+    {
+      "role": "wellbore",
+      "start": [
+        75.75,
+        56.0
+      ],
+      "end": [
+        62.25,
+        56.0
+      ]
+    },
+    {
+      "role": "wellbore",
+      "start": [
+        117.75,
+        56.0
+      ],
+      "end": [
+        104.25,
+        56.0
+      ]
+    }
+  ],
+  "no_title": true,
+  "legend": "separate",
+  "panel_labels": [],
+  "panel_font_pt": [],
+  "symbol_conflicts": [],
+  "min_font_pt": 7.0,
+  "max_font_pt": 7.0,
+  "overflow": [],
+  "label_overlap_candidates": [],
+  "outputs": {
+    "mechanism.png": "f57a19563cc8620c287949ec59cd9a0de00c978fed491d03fa237c839e1cf527",
+    "mechanism.svg": "c61ae1e6a1ee87bef0bfed3db95c9796ae04f7e833794522f84e753d80d3bb68",
+    "mechanism.pdf": "aa9c91b2dff180d902b5e28445cc62ec8621034b064b14e2b65078af665cd152",
+    "mechanism.caption.txt": "69a77133fba29a25d9cc6df86053f9b35ac834ac2579a44dacff9c6da2a44774"
+  },
+  "review": "layout checks clear; review scientific content"
+}

@@ -1,0 +1,6 @@
+Synthetic example only. These are not observations.
+Porosity versus permeability for synthetic sandstone samples. Inference is confined to this example.
+log10(y) = 0.26359 x -3.691     R² = 0.7981     n = 128
+Pooled ordinary least squares. Shading is the pointwise 95% confidence band for the conditional mean in regression space. The interval assumes independent normal errors with constant variance. It is not an individual prediction interval. R² is on the fitted response scale.
+Marginal bars stack groups with common bin edges.
+Marginal histograms show counts. Vertical bins use log10(y).
