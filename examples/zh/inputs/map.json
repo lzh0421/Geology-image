@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "kind": "map",
+  "synthetic": true,
+  "data": "map.csv",
+  "caption": {
+    "zh": "上砂层厚度平面图。A—A′ 为连井剖面线。坐标为局部千米网格，北向已指定。",
+    "en": "Upper sandstone thickness. A–A′ marks the section trace on a local, north-up kilometre grid."
+  },
+  "horizontal_unit": "km",
+  "field": {
+    "zh": "上砂层厚度",
+    "en": "Upper sandstone thickness"
+  },
+  "unit": "m",
+  "wells": [
+    {
+      "id": "T-01",
+      "x": 1.15,
+      "y": 3.0
+    },
+    {
+      "id": "T-02",
+      "x": 3.35,
+      "y": 3.0
+    },
+    {
+      "id": "T-03",
+      "x": 4.82,
+      "y": 3.0
+    },
+    {
+      "id": "T-04",
+      "x": 6.73,
+      "y": 3.0
+    },
+    {
+      "id": "T-05",
+      "x": 8.25,
+      "y": 3.0
+    },
+    {
+      "id": "T-06",
+      "x": 2.47,
+      "y": 4.88
+    },
+    {
+      "id": "T-07",
+      "x": 6.45,
+      "y": 1.41
+    }
+  ],
+  "north_up": true,
+  "crs": {
+    "zh": "局部千米网格",
+    "en": "Local kilometre grid"
+  },
+  "section": [
+    [
+      0.0,
+      3.0
+    ],
+    [
+      9.0,
+      3.0
+    ]
+  ],
+  "ends": [
+    "A",
+    "A′"
+  ],
+  "faults": [
+    {
+      "id": "F1",
+      "path": [
+        [
+          5.4,
+          0
+        ],
+        [
+          5.4,
+          6.0
+        ]
+      ]
+    }
+  ],
+  "contour_step": 5
+}

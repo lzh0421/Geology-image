@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "kind": "scatter",
+  "synthetic": true,
+  "csv_sha256": "c54bd9736d1cef9dc95fa5b2afa7bde32e34f4a3dd5aeedb8f73c8ba28880b98",
+  "spec_sha256": "2492d9305bb2fead1ad0865d801f90e8408965bf46d8074a0c8e6f386925bf82",
+  "row_count": 128,
+  "warnings": [],
+  "data_bounds": {
+    "x": [
+      5.74392,
+      18.098247
+    ],
+    "y": [
+      0.004483,
+      24.564467
+    ]
+  },
+  "missing": {
+    "x": 0,
+    "y": 0
+  },
+  "renderer": "1.0.0",
+  "render_dpi": 210,
+  "profile": "cn",
+  "well_ids": [],
+  "lang": "zh",
+  "width_mm": 180.0,
+  "height_mm": 161.719,
+  "fonts": [
+    "Arial",
+    "Microsoft YaHei",
+    "DejaVu Sans"
+  ],
+  "group_marginals": true,
+  "histogram_counts": {
+    "0": {
+      "x": [
+        0,
+        0,
+        2,
+        6,
+        9,
+        8,
+        15,
+        14,
+        10,
+        5,
+        2,
+        1
+      ],
+      "y": [
+        0,
+        2,
+        1,
+        5,
+        2,
+        19,
+        14,
+        13,
+        9,
+        4,
+        2,
+        1
+      ]
+    },
+    "1": {
+      "x": [
+        1,
+        6,
+        9,
+        16,
+        7,
+        6,
+        7,
+        3,
+        0,
+        1,
+        0,
+        0
+      ],
+      "y": [
+        1,
+        9,
+        9,
+        13,
+        10,
+        9,
+        4,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  "marginal_bins": 12,
+  "histogram_y_domain": "log10(y)",
+  "groups": {
+    "0": 72,
+    "1": 56
+  },
+  "fit": {
+    "method": "ols-log10",
+    "intercept": -3.6910269366914297,
+    "slope": 0.2635936294711406,
+    "R2": 0.7980630666709664,
+    "response": "log10(y)",
+    "n": 128,
+    "confidence": 0.95,
+    "interval": "pointwise conditional mean in regression space",
+    "display_range": [
+      5.74392,
+      18.098247
+    ]
+  },
+  "fit_label_inside": true,
+  "panel_labels": [],
+  "panel_font_pt": [],
+  "symbol_conflicts": [],
+  "min_font_pt": 7.5,
+  "max_font_pt": 7.8,
+  "overflow": [],
+  "label_overlap_candidates": [],
+  "outputs": {
+    "scatter.png": "fdeb7d7fedc0b61c9168fc0c784bde27fc1842f1c922a68e11d6919915124d88",
+    "scatter.svg": "546c036dbbb02095fc4921c9bc1f92b1f7b1c958f932f1e156ae4c71fa6bdb66",
+    "scatter.pdf": "dfb14f94fbb20b9133638c3d3a9834ee7b8994b9bf821142f5f709337f542211",
+    "scatter.caption.txt": "852876f00a4ddce9098989b274fe02633eda38c21eef0502a4d81b42c871b872"
+  },
+  "review": "layout checks clear; review scientific content"
+}

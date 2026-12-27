@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "kind": "slice",
+  "synthetic": true,
+  "data": "slice.csv",
+  "caption": {
+    "zh": "合成地震体的水平等时切片。同一波场使用统一的对称色标，时间为双程时。",
+    "en": "Time slices through the synthetic seismic volume. All panels share a symmetric amplitude scale."
+  },
+  "crs": {
+    "zh": "局部千米网格",
+    "en": "Local kilometre grid"
+  },
+  "north_up": true,
+  "levels": [
+    1912,
+    1952,
+    1992,
+    2032
+  ],
+  "level_name": "TWT",
+  "level_unit": "ms",
+  "slice_mode": "time",
+  "diverging": true,
+  "limits": [
+    -0.45,
+    0.45
+  ],
+  "horizontal_unit": "km",
+  "polarity": "positive peak",
+  "wells": [
+    {
+      "id": "T-01",
+      "x": 1.15,
+      "y": 3.0
+    },
+    {
+      "id": "T-02",
+      "x": 3.35,
+      "y": 3.0
+    },
+    {
+      "id": "T-03",
+      "x": 4.82,
+      "y": 3.0
+    },
+    {
+      "id": "T-04",
+      "x": 6.73,
+      "y": 3.0
+    },
+    {
+      "id": "T-05",
+      "x": 8.25,
+      "y": 3.0
+    }
+  ],
+  "section": [
+    [
+      0.0,
+      3.0
+    ],
+    [
+      9.0,
+      3.0
+    ]
+  ],
+  "ends": [
+    "A",
+    "A′"
+  ],
+  "field": {
+    "zh": "相对振幅",
+    "en": "Relative amplitude"
+  },
+  "unit": "1"
+}

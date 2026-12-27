@@ -1,0 +1,2 @@
+数据来源为Firdaus, Gama & Prasad, Manika (2021). Pressure-dependent porosity and permeability of Bakken Petroleum System cores. PANGAEA. https://doi.org/10.1594/PANGAEA.933114 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Subset at 3.4 MPa, regrouped and plotted.
+Bakken 石油系统岩心在 3.4 MPa 静水围压下的孔隙度与渗透率。每个编号保留该级围压的一次观测，共 17 个样品。分组取自编号后缀。未合并其他围压下的重复测量，未拟合。

@@ -1,0 +1,12 @@
+数据来源为Zeeden, Christian, Ulfers, Arne, Wonik, Thomas & Grelle, Thomas (2026). Downhole logging data from DOVE-ICDP borehole 5068_H at Lichtenegg. PANGAEA. https://doi.org/10.1594/PANGAEA.995769 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Six traces selected and plotted.
+DOVE-ICDP 5068_H 孔六道测井曲线，沿原表深度从 0.42 至 77.40 m，采样间隔 0.02 m。空白表示原列缺测。未补值、平滑或划分岩性。
+深度基准为沉积物或岩石深度，向下为正。
+总自然伽马 (GR)   20.0–120.0 gAPI   线性
+钾含量 (K)   0.0–2.0 %   线性
+铀含量 (U)   0.0–4.0 mg/kg   线性
+钍含量 (Th)   0.0–12.0 mg/kg   线性
+纵波速度 (Vp)   1000.0–4000.0 m/s   线性
+深电阻率 (ATR)   0.0–150.0 Ω·m   线性
+曲线在空值及大于下列采样间隔处断开 0.08 m.
+Vp 标出的长缺测段为 0.42–44.4 m。
+ATR 标出的长缺测段为 0.42–56.36 m。

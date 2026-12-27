@@ -1,0 +1,2 @@
+Data source is Firdaus, Gama & Prasad, Manika (2021). Pressure-dependent porosity and permeability of Bakken Petroleum System cores. PANGAEA. https://doi.org/10.1594/PANGAEA.933114 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Subset at 3.4 MPa, regrouped and plotted.
+Porosity and permeability of 17 Bakken Petroleum System core samples at 3.4 MPa hydrostatic confining pressure. One record per sample. Symbols use the source ID suffixes. Other pressure steps are excluded, with no fit.

@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "kind": "well",
+  "synthetic": false,
+  "source": "Zeeden, Christian, Ulfers, Arne, Wonik, Thomas & Grelle, Thomas (2026). Downhole logging data from DOVE-ICDP borehole 5068_H at Lichtenegg. PANGAEA. https://doi.org/10.1594/PANGAEA.995769 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Six traces selected and plotted.",
+  "caption": {
+    "zh": "DOVE-ICDP 5068_H 孔六道测井曲线，沿原表深度从 0.42 至 77.40 m，采样间隔 0.02 m。空白表示原列缺测。未补值、平滑或划分岩性。",
+    "en": "Six downhole logs at DOVE-ICDP 5068_H, using the original depth column from 0.42 to 77.40 m at 0.02 m intervals. Blanks are missing values. No smoothing, imputation or lithological interpretation."
+  },
+  "data": "well.csv",
+  "well": "5068_H",
+  "datum": {
+    "zh": "沉积物或岩石深度",
+    "en": "Sediment or rock depth"
+  },
+  "unit": "m",
+  "depth_step": 5,
+  "tracks": [
+    {
+      "column": "gr",
+      "name": {
+        "zh": "总自然伽马",
+        "en": "Total gamma"
+      },
+      "short": "GR",
+      "unit": "gAPI",
+      "limits": [
+        20,
+        120
+      ],
+      "color": "#125a57"
+    },
+    {
+      "column": "k",
+      "name": {
+        "zh": "钾含量",
+        "en": "Potassium"
+      },
+      "short": "K",
+      "unit": "%",
+      "limits": [
+        0,
+        2
+      ],
+      "color": "#bd5429"
+    },
+    {
+      "column": "u",
+      "name": {
+        "zh": "铀含量",
+        "en": "Uranium"
+      },
+      "short": "U",
+      "unit": "mg/kg",
+      "limits": [
+        0,
+        4
+      ],
+      "color": "#38558b"
+    },
+    {
+      "column": "th",
+      "name": {
+        "zh": "钍含量",
+        "en": "Thorium"
+      },
+      "short": "Th",
+      "unit": "mg/kg",
+      "limits": [
+        0,
+        12
+      ],
+      "color": "#7e5e35"
+    },
+    {
+      "column": "vp",
+      "name": {
+        "zh": "纵波速度",
+        "en": "P-wave velocity"
+      },
+      "short": "Vp",
+      "unit": "m/s",
+      "limits": [
+        1000,
+        4000
+      ],
+      "color": "#744785"
+    },
+    {
+      "column": "atr",
+      "name": {
+        "zh": "深电阻率",
+        "en": "Deep resistivity"
+      },
+      "short": "ATR",
+      "unit": "Ω·m",
+      "limits": [
+        0,
+        150
+      ],
+      "color": "#0a7187"
+    }
+  ]
+}

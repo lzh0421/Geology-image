@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "kind": "scatter",
+  "synthetic": false,
+  "csv_sha256": "c810cf898979586adca0b314daa5743bce785f227215ec1730d2c134abd6b13f",
+  "spec_sha256": "9c9106e0d87b6a1a8681102f77e5ee2d4651a03a7a775f1775ff590c4a47e8cf",
+  "row_count": 17,
+  "warnings": [],
+  "data_bounds": {
+    "x": [
+      0.69,
+      7.35
+    ],
+    "y": [
+      0.000391,
+      85.6
+    ]
+  },
+  "missing": {
+    "x": 0,
+    "y": 0
+  },
+  "renderer": "1.0.0",
+  "render_dpi": 210,
+  "profile": "cn",
+  "well_ids": [],
+  "lang": "zh",
+  "width_mm": 180.0,
+  "height_mm": 137.812,
+  "fonts": [
+    "Arial",
+    "Microsoft YaHei",
+    "DejaVu Sans"
+  ],
+  "sparse_symbols": true,
+  "groups": {
+    "LLP": 4,
+    "UBS": 1,
+    "MB": 5,
+    "LBS": 2,
+    "TF": 5
+  },
+  "legend_columns": 5,
+  "panel_labels": [],
+  "panel_font_pt": [],
+  "symbol_conflicts": [],
+  "min_font_pt": 7.5,
+  "max_font_pt": 7.8,
+  "overflow": [],
+  "label_overlap_candidates": [],
+  "outputs": {
+    "scatter.png": "46ed51c40d89c8539f2b7bef1d544ac2377222209bd5f404a7da97eebc4887fd",
+    "scatter.svg": "d401be4a997d2883bb4bea2d46d64972670a76eae5575210018647d4c0028664",
+    "scatter.pdf": "cdf6f924517f21cdb029d4d47ae900128933aeb2ddc3adb490eb00a236a00018",
+    "scatter.caption.txt": "d36f7b8fb5a6dc4e6bcaa207110f2e25cda9110a19f4a5073412fd4000192ee7"
+  },
+  "review": "layout checks clear; review scientific content"
+}

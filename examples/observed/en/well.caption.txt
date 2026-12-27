@@ -1,0 +1,12 @@
+Data source is Zeeden, Christian, Ulfers, Arne, Wonik, Thomas & Grelle, Thomas (2026). Downhole logging data from DOVE-ICDP borehole 5068_H at Lichtenegg. PANGAEA. https://doi.org/10.1594/PANGAEA.995769 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Six traces selected and plotted.
+Six downhole logs at DOVE-ICDP 5068_H, using the original depth column from 0.42 to 77.40 m at 0.02 m intervals. Blanks are missing values. No smoothing, imputation or lithological interpretation.
+Vertical reference is Sediment or rock depth. Positive down.
+Total gamma (GR)   20.0–120.0 gAPI   linear
+Potassium (K)   0.0–2.0 %   linear
+Uranium (U)   0.0–4.0 mg/kg   linear
+Thorium (Th)   0.0–12.0 mg/kg   linear
+P-wave velocity (Vp)   1000.0–4000.0 m/s   linear
+Deep resistivity (ATR)   0.0–150.0 Ω·m   linear
+Curves break at nulls and gaps above 0.08 m.
+Vp marked null intervals are 0.42–44.4 m.
+ATR marked null intervals are 0.42–56.36 m.

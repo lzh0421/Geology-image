@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "kind": "seismic",
+  "synthetic": true,
+  "csv_sha256": "330e487a6ac9df2cbc4797993f7f0b91af34006c21b13e38733f18d4bf12bc41",
+  "spec_sha256": "0091925d1b1fa5b94f71d64d3194692dd38b201a70d250f2c4f7d0ab8c4db7b6",
+  "row_count": 81631,
+  "warnings": [],
+  "data_bounds": {
+    "x": [
+      0.0,
+      9.0
+    ],
+    "y": [
+      1840.0,
+      2200.0
+    ],
+    "value": [
+      -0.339193,
+      0.391192
+    ]
+  },
+  "missing": {
+    "x": 0,
+    "y": 0,
+    "value": 0
+  },
+  "grid_nx_ny": [
+    451,
+    181
+  ],
+  "interpreted_segments": [
+    2,
+    2
+  ],
+  "renderer": "1.0.0",
+  "render_dpi": 210,
+  "profile": "cn",
+  "well_ids": [
+    "T-01",
+    "T-02",
+    "T-03",
+    "T-04",
+    "T-05"
+  ],
+  "lang": "zh",
+  "width_mm": 180.0,
+  "height_mm": 166.0,
+  "fonts": [
+    "Arial",
+    "Microsoft YaHei",
+    "DejaVu Sans"
+  ],
+  "color_limits": [
+    -0.45,
+    0.45
+  ],
+  "vertical_increases_down": true,
+  "polarity": "positive peak",
+  "amplitude_panels": 2,
+  "shared_scale": true,
+  "panel_labels": [
+    "a",
+    "b"
+  ],
+  "panel_font_pt": [
+    9.0,
+    9.0
+  ],
+  "symbol_conflicts": [],
+  "min_font_pt": 7.5,
+  "max_font_pt": 8.5,
+  "overflow": [],
+  "label_overlap_candidates": [],
+  "outputs": {
+    "seismic.png": "b67c818c6b62616dbf18f24bec367aabde9a981db64a8abc06dee61838fdd36c",
+    "seismic.svg": "021385583bdc4d1b13c7988a6caf1cb292c093e20ac0bf84d738abbc3c343491",
+    "seismic.pdf": "179c1c7082178fd022f9cef742bb9ffac4f6d9b91f9b77f5288a9f1e3f975d55",
+    "seismic.caption.txt": "e119fe4adde4e134562e107ded7d302136047828c2ef4e2a5e798707f7eeed56"
+  },
+  "review": "layout checks clear; review scientific content"
+}

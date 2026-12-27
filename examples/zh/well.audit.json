@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "kind": "well",
+  "synthetic": true,
+  "csv_sha256": "7c1db666e82e9a2165d3d9a826f1cabc31cb88fc4842768178723bbd90d3f240",
+  "spec_sha256": "59a7c78920d878d67316ca333b0b275a8f1b0f2ff43444a50067d42d4e6ffadd",
+  "row_count": 724,
+  "warnings": [],
+  "data_bounds": {
+    "depth": [
+      2366.0,
+      2546.75
+    ],
+    "gr": [
+      21.476771,
+      140.591145
+    ],
+    "rt": [
+      1.537871,
+      153.048893
+    ],
+    "phi": [
+      0.09901,
+      18.459669
+    ],
+    "sw": [
+      21.741574,
+      99.260838
+    ]
+  },
+  "missing": {
+    "depth": 0,
+    "gr": 0,
+    "rt": 27,
+    "phi": 0,
+    "sw": 27
+  },
+  "sample_counts": {
+    "phi": 17
+  },
+  "gap_limit": 1.0,
+  "gap_breaks": 0,
+  "renderer": "1.0.0",
+  "render_dpi": 210,
+  "profile": "cn",
+  "well_ids": [
+    "T-02"
+  ],
+  "lang": "zh",
+  "width_mm": 180.0,
+  "height_mm": 148.0,
+  "fonts": [
+    "Arial",
+    "Microsoft YaHei",
+    "DejaVu Sans"
+  ],
+  "track_segments": {
+    "gr": 1,
+    "rt": 2,
+    "phi": 1,
+    "sw": 2
+  },
+  "depth_limits": [
+    2365.82329,
+    2547.93833
+  ],
+  "depth_increases_down": true,
+  "track_scales": [
+    "linear",
+    "log",
+    "linear",
+    "linear"
+  ],
+  "panel_labels": [],
+  "panel_font_pt": [],
+  "symbol_conflicts": [],
+  "min_font_pt": 7.5,
+  "max_font_pt": 8.8,
+  "overflow": [],
+  "label_overlap_candidates": [],
+  "outputs": {
+    "well.png": "c5e7360d46220517c5c60cf5486de23224e2c59c2648f9409e447d2b6d6e8cb1",
+    "well.svg": "9db01719e2289005d98311df5493a9d088ba86e60b3d97e5807775e87017bb1a",
+    "well.pdf": "ed9713b9565968c8b2e4212fbe1bac5537199ec69c95954dd91af638bf63d764",
+    "well.caption.txt": "41af17a1b1413645f04c5a8715fc39844a36d50315360b7c080809541ed8d30b"
+  },
+  "review": "layout checks clear; review scientific content"
+}
